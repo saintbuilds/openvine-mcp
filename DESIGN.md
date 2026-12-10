@@ -299,11 +299,38 @@ asks for one: `hello.openvine@gmail.com` (OPENVINE's public contact).
    for local (npm) servers; our server is remote, so it belongs in
    `punkpeye/awesome-remote-mcp-servers` instead. Defer until npm exists.
 
-## Schedule (agreed 2026-12-10)
-- Day 1 (today): research + this design — DONE.
-- Day 2–3: build stdio + HTTP server, local tests. — stdio DONE in Stage 2
-  (2026-12-10, 12/12 smoke checks pass); HTTP moved to Stage 3.
-- Day 4: Vercel remote deploy + remote tests. — DONE 2026-12-10
+## Schedule (agreed 2026-10-10, stages not days — user 2026-12-10 19:44 WITA)
+- Stage 1: research + this design — DONE 2026-12-10.
+- Stage 2: build stdio + HTTP server, local tests. — stdio DONE 2026-12-10
+  (12/12 smoke checks pass); HTTP moved to Stage 3.
+- Stage 3: Vercel remote deploy + remote tests. — DONE 2026-12-10
   (deployment dpl_GWC1H3L3jpsJJSA9vSx4yHxrPbYN, live tests pass).
-- Day 5: npm + GitHub + directory submissions (needs npm account).
-- Day 6: announcement (Dev.to + README).
+- Stage 4: npm + GitHub + directory submissions (needs npm account).
+- Stage 5: announcement (Dev.to + README).
+
+## Stage 4 addendum — npm publish (2026-12-10 evening, DONE to live)
+- npm account: `openvine` (verified via registry whoami). Token stored as
+  custom.npm connector (bearer, registry.npmjs.org); publish helper
+  `~/workspace/custom-connectors/custom.npm/bin/publish.py` (registry PUT API,
+  tarball base64). Connector doc: `~/workspace/custom-connectors/custom.npm/`.
+- npm staged publishing (new, Oct 2026): a PUT publish only STAGES the
+  version; a new package shows public placeholder `0.0.0-stage` and the real
+  version stays hidden until a maintainer approves it with 2FA on npmjs.com
+  (Account Settings → Staged Packages tab → Add to batch → Approve).
+- Token gotchas, in order: (1) first granular token had "No access" —
+  needs "Read and write (publish and stage)" + "All packages" (package does
+  not exist yet, cannot scope to it); (2) publish 403 until the token had
+  "Bypass two-factor authentication (2FA)" checked — account enforces 2FA.
+- v0.1.0: staged 21:20 WITA, user approved, LIVE (latest 0.1.0, 2 versions).
+  BUT `npx openvine-mcp` was broken: dist/server.js had no
+  `#!/usr/bin/env node` shebang, so the shell tried to run JS directly.
+- v0.1.1: shebang added to src/server.ts + chmod +x dist/server.js, staged
+  21:25 WITA — awaiting user approval in Staged Packages. After approval,
+  verify with `npx -y openvine-mcp` (pipe an MCP initialize request) and
+  `npm view openvine-mcp version`.
+- Repo pushed: shebang fix (0ae45d3) + tarball cleanup (2ef6016); *.tgz now
+  gitignored. package.json `private` flag removed for publish.
+- Still open after npm: Official MCP Registry submission (needs live npm
+  package, `server.json`, namespace `io.github.saintbuilds/openvine-mcp`) —
+  unblocks PulseMCP auto-ingest. Glama submission needs the user's Glama
+  account. mcpservers.org submission already sent, review ≤2 weeks.
