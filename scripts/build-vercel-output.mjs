@@ -8,7 +8,8 @@
 //
 // Layout produced:
 //   .vercel/output/config.json                          {"version": 3}
-//   .vercel/output/functions/mcp.func/index.js         esbuild bundle of src/http.ts
+//   .vercel/output/functions/mcp.func/index.cjs        CJS wrapper (launcher entrypoint)
+//   .vercel/output/functions/mcp.func/bundle.cjs       esbuild bundle of src/http.ts
 //   .vercel/output/functions/mcp.func/.vc-config.json
 //   .vercel/output/functions/mcp.func/data/catalog.json  trimmed catalog (runtime fs read)
 //   .vercel/output/static/**                           copy of public/
@@ -36,22 +37,36 @@ const FUNC = join(OUT, 'functions', 'mcp.func');
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(FUNC, { recursive: true });
 
+// The Vercel Nodejs launcher loads the entrypoint with require() (CJS):
+// an ESM bundle fails at load with "Cannot use import statement outside
+// a module" (verified in runtime logs, dpl_CMskyLRWSCA2uWLEH3T2FsnWo4ZK).
+// So the bundle is CJS, and index.cjs is a 1-line CJS wrapper re-exporting
+// it as module.exports (the function the launcher calls with (req, res)).
+// The entrypoint is .cjs (not .js) so Node treats it as CJS even though
+// the repo root package.json says "type": "module".
+// esbuild rewrites import.meta.url in the CJS bundle to a file-URL shim,
+// so catalog.ts path resolution keeps working.
 await esbuild.build({
   entryPoints: [join(ROOT, 'src', 'http.ts')],
   bundle: true,
   platform: 'node',
-  format: 'esm',
-  outfile: join(FUNC, 'index.js'),
+  format: 'cjs',
+  outfile: join(FUNC, 'bundle.cjs'),
   logLevel: 'warning',
 });
+
+writeFileSync(
+  join(FUNC, 'index.cjs'),
+  "// CJS entrypoint the Vercel Nodejs launcher requires.\nmodule.exports = require('./bundle.cjs').default;\n",
+);
 
 writeFileSync(
   join(FUNC, '.vc-config.json'),
   JSON.stringify(
     {
       runtime: 'nodejs26.x',
-      handler: 'index.js',
-      launcher: { type: 'Nodejs', entrypoint: 'index.js' },
+      handler: 'index.cjs',
+      launcher: { type: 'Nodejs', entrypoint: 'index.cjs' },
       shouldAddHelpers: true,
       shouldAddSourcemapSupport: false,
       supportsResponseStreaming: true,

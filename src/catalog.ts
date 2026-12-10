@@ -5,6 +5,16 @@ import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
+// Directory of the current module, in both ESM and CJS-bundle form.
+// esbuild's CJS output replaces `import.meta` with an empty object, so
+// `import.meta.url` is undefined in the Vercel bundle; __dirname is the
+// reliable equivalent there. In ESM __dirname does not exist, so fall
+// back to import.meta.url.
+export function currentDir(): string {
+  if (typeof __dirname === 'string' && __dirname) return __dirname;
+  return dirname(fileURLToPath(import.meta.url));
+}
+
 // The catalog lives in different places per transport:
 // - bundled Vercel function: <func>/data/catalog.json (files outside the
 //   .func directory are NOT deployed with the function, so the copy must
@@ -12,7 +22,7 @@ import { dirname, join } from 'node:path';
 //   and the function crashes with FUNCTION_INVOCATION_FAILED)
 // - stdio / local builds: <root>/data/catalog.json (dist/../data/ or src/../data/)
 function resolveCatalogPath(): string {
-  const here = dirname(fileURLToPath(import.meta.url));
+  const here = currentDir();
   for (const candidate of [
     join(here, 'data', 'catalog.json'),
     join(here, '..', 'data', 'catalog.json'),
