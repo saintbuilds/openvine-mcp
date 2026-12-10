@@ -130,18 +130,102 @@ Built in `~/workspace/prism/mcp/`. No deploy, no publish, no repo.
   MCP Inspector CLI (stronger: scripted assertions, exit code).
 
 ### Still unverified / not done (Stage 3+)
-- HTTP transport + Vercel deploy (Stage 3) — `createServer()` is ready
-  to be wrapped in `createMcpHandler`, but no HTTP code exists yet.
+- HTTP transport + Vercel deploy (Stage 3) — DONE, see "Stage 3 result"
+  below.
 - Claude Desktop end-to-end (config + live call) — not tested; only the
   scripted client was used.
-- Cold-start latency on serverless — cannot be measured locally.
-- npm publish + GitHub repo + directory submissions (Stage 4) — need
-  the user's npm account.
+- Cold-start latency on serverless — measured live in Stage 3
+  (~2.2 s first request, see below).
+- npm publish + GitHub repo + directory submissions (Stage 4) — repo
+  created in Stage 3; npm publish + directories still need the user's
+  npm account.
+
+## Stage 3 result (2026-12-10, Vercel deploy + remote tests — DONE)
+
+### What was deployed
+- GitHub repo: `saintbuilds/openvine-mcp` (public, MIT), branch `master`.
+  Commits: `702b0ea` (initial), `3d224cf` (functions key), `9c3cfe7`
+  (Build Output API), `a91cfc6` (route fix), `71ffdd2` (CJS bundle fix),
+  `3e25c9c` (live test script).
+- Vercel project: `openvine-mcp`, ID `prj_PXQq116oshFf632nI2kMKcOAVeup`,
+  team SMN `team_LDLo1SoOxokEPMXscNnmfPya` (same team as the site).
+- Live endpoint: `https://openvine-mcp.vercel.app/mcp` (POST, Streamable
+  HTTP, no auth in v1). Landing page at `/` (human-readable, links the
+  endpoint + tools).
+- Production deployment: `dpl_GWC1H3L3jpsJJSA9vSx4yHxrPbYN`, READY,
+  sha `3e25c9c`.
+
+### How it is built (the part that took 4 deployments to get right)
+- `src/http.ts` wraps `createServer()` in the SDK v2 stateless handler
+  (`createMcpHandler`) and adapts Vercel Node `(req, res)` ↔ web
+  Request/Response. `vercel.json` is only `{"buildCommand": "npm run build"}`.
+- `npm run build` = `build:catalog` + `tsc` + `scripts/build-vercel-output.mjs`,
+  which writes the Vercel Build Output API layout directly into
+  `.vercel/output/`: `config.json` (`{"version": 3}`),
+  `functions/mcp.func/` (bundle + `.vc-config.json`, runtime
+  `nodejs26.x`, `maxDuration: 10`), `functions/mcp.func/data/catalog.json`,
+  `static/` (landing page).
+- Three failures on the way, all fixed and worth remembering:
+  1. **Zero-config never registered the function.** Two deployments
+     failed `STATIC_BUILD_NO_OUT_DIR` even though `api/mcp.ts` existed
+     and `functions` was declared in `vercel.json`. Fix: Build Output
+     API (`.vercel/output`) instead of relying on detection.
+  2. **Wrong route.** Functions route by directory: `functions/api/mcp.func`
+     serves `/api/mcp`, not `/mcp` — first live deploy 404'd at `/mcp`
+     while `/api/mcp` answered. Fix: function at `functions/mcp.func`.
+     The `/api/mcp` answer on that deploy was Vercel's zero-config
+     detection registering `api/mcp.ts` as a second function; moving the
+     entry to `src/http.ts` removed it (`/api/mcp` now 404s).
+  3. **ESM bundle + CJS launcher.** The Vercel Nodejs launcher
+     `require()`s the entrypoint: an ESM bundle died at load with
+     `Cannot use import statement outside a module`
+     (FUNCTION_INVOCATION_FAILED on every request, incl. GET).
+     Fix: esbuild `format: 'cjs'` (`bundle.cjs`) + CJS wrapper entrypoint
+     (`index.cjs`, `module.exports = require('./bundle.cjs').default`).
+     Related: esbuild's CJS output replaces `import.meta` with `{}`,
+     so `catalog.ts`/`server.ts` now resolve their directory via
+     `__dirname` in CJS and `import.meta.url` in ESM (`currentDir()`),
+     and the catalog copy must live INSIDE the `.func` dir — files
+     outside it are not deployed with the function.
+- Local tests (all pass): `npm test` (stdio smoke), `npm run test:http`
+  (adapter), `npm run test:bundle` (the exact `.vercel/output` bundle),
+  `npm run test:live` (official client against the live URL).
+
+### Test evidence (live, 2026-12-10 ~20:10 WITA)
+- `POST /mcp` initialize → HTTP 200, `serverInfo {name: "openvine",
+  version: "0.1.0"}`, protocol `2025-03-26`. First request 2.22 s
+  (cold start, measured from this VM through the egress proxy — the
+  proxy adds latency, so true function cold start is lower; warm
+  requests from here measure ~2 s the same way, i.e. the proxy
+  dominates what curl sees).
+- `tools/list` → exactly `search_apis`, `get_api`, `list_categories`.
+- `search_apis {query:"weather"}` → 37 matching; top Carbon Intensity
+  (Great Britain), Open-Meteo Forecast, SunriseSunset.io. With
+  `cors_only:true` → 26 matching, all `cors: true`.
+- `get_api {name:"open-meteo-forecast"}` → health 100 Excellent,
+  `sample_status: 200`.
+- `list_categories` → 51 categories, counts sum to 1,312.
+- `openvine://stats` → 1,312 APIs, 51 categories, health 504/789/19,
+  680 with sample, 782 CORS-open, 597 tryable — matches the site.
+- Bad input (`limit: 999`) → HTTP 200 with clean `isError`, no crash.
+- `GET /` → 200 landing page. `GET /api/mcp` → 404 (only `/mcp` exists).
+
+### Known warts / still unverified
+- The Vercel project was created with production branch `main`, but the
+  repo's branch is `master`; the connector has no way to change the
+  production branch, so pushes to `master` do NOT auto-deploy —
+  production deploys are manual `create_deployment` calls (same pattern
+  as the site). Preview deployments are created from `main`, which has
+  only the LICENSE commit.
+- Claude Desktop end-to-end (config + live call) — still untested.
+- Stage 4 (npm publish + directory submissions) — still blocked on the
+  user's npm account (not yet created).
 
 ## Schedule (agreed 2026-12-10)
 - Day 1 (today): research + this design — DONE.
 - Day 2–3: build stdio + HTTP server, local tests. — stdio DONE in Stage 2
   (2026-12-10, 12/12 smoke checks pass); HTTP moved to Stage 3.
-- Day 4: Vercel remote deploy + remote tests.
+- Day 4: Vercel remote deploy + remote tests. — DONE 2026-12-10
+  (deployment dpl_GWC1H3L3jpsJJSA9vSx4yHxrPbYN, live tests pass).
 - Day 5: npm + GitHub + directory submissions (needs npm account).
 - Day 6: announcement (Dev.to + README).
