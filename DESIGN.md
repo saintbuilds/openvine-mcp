@@ -402,3 +402,54 @@ asks for one: `hello.openvine@gmail.com` (OPENVINE's public contact).
   git-linked, site content untouched.
 - Still open: user publishes the Dev.to draft when ready. Glama and
   mcpservers.org submissions pending review (Stage 4).
+
+## Data refresh automation (2026-12-10, weekly — DONE, cron set)
+- Problem: `data/catalog.json` is a snapshot of the verified dataset.
+  After each Monday full re-check updates `prism-v1-verified.json`, the
+  MCP catalog (and the npm package + Vercel function built from it) goes
+  stale unless refreshed.
+- Script: `scripts/refresh-data.mjs` (Node, no deps). Regenerates the
+  catalog via `scripts/build-catalog.mjs`, then compares the sha256 of
+  the catalog `entries` array against `data/.last-synced-hash`
+  (committed; bootstrapped from the committed `data/catalog.json` when
+  absent). The hash covers entries only, NOT `generated_at` — the build
+  stamps a new timestamp on every run, so hashing the whole file would
+  report a phantom change every week.
+- No change: restores `data/catalog.json`, logs "no change", exits 0.
+  Nothing is deployed, published, or committed.
+- On change: bumps the patch version in `package.json` AND
+  `src/server.ts` `SERVER_VERSION` (kept in sync), rebuilds
+  (`npm run build` + `chmod +x dist/server.js`), commits catalog +
+  hash + version and pushes to `master`, creates a Vercel production
+  deployment from master (`create_deployment`, target production,
+  gitSource saintbuilds/openvine-mcp master — pushes do NOT auto-deploy,
+  the project production branch is `main`), polls `get_deployment`
+  until READY (10 min cap), verifies the live `/mcp` endpoint returns
+  the new `serverInfo` version, then `npm pack` + publish via the
+  stored custom.npm credential
+  (`~/workspace/custom-connectors/custom.npm/bin/publish.py`), and
+  polls the registry until the new version is listed AND its tarball
+  returns 200 (npm metadata + CDN lag: several minutes; do not trust
+  the first 404 — the tarball can 404 while the metadata already lists
+  the version).
+- Flags: `--dry-run` (detect + print exactly what WOULD happen, no
+  deploy/publish/commit), `--force` (treat as changed; testing only,
+  NEVER in the cron), `--src <path>` (test against a modified dataset
+  copy; also honored via `CATALOG_SRC` env, which build-catalog reads),
+  `--log <path>`.
+- Tests 2026-12-10: `--dry-run` → no change (hash matched HEAD,
+  exit 0); modified `/tmp` dataset copy + `--dry-run` → change
+  detected, WOULD bump 0.1.2 -> 0.1.3; `--force --dry-run` → treated
+  as changed. No real version was published during testing.
+- Cron: `openvine-mcp-weekly-refresh`, Mondays 11:00 WITA (after the
+  07:00-10:00 weekly re-check window), owner
+  `goal:prism-free-api-directory`. Runs the script with no flags,
+  appends to `~/workspace/goals/prism-free-api-directory/hidden_files/mcp-refresh.log`,
+  reports only when it deployed/published something or failed; silent
+  on no-change runs. Vercel deploy / npm publish steps may surface
+  approval cards; they are part of this authorized weekly refresh.
+- Known gaps (not in this automation): the Official MCP Registry
+  listing (`server.json` version) is NOT bumped or republished by the
+  refresh — it drifts behind npm after the first data refresh. Republish
+  with `mcp-publisher` when the version moves. The `0.0.0-stage`
+  placeholder version stays in the registry; ignore it.
