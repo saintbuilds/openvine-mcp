@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OPENVINE MCP Server</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 640px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #0b1530; background: #EEEFE9; }
+  code { background: #e3e8ef; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+  pre { background: #0b1530; color: #f3f7ff; padding: 14px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: #1a5fd8; }
+</style>
+</head>
+<body>
+<h1>OPENVINE MCP Server</h1>
+<p>A <a href="https://modelcontextprotocol.io">Model Context Protocol</a> server for
+<a href="https://openvine.vercel.app">OPENVINE</a> — a registry of 1,312 verified
+free public APIs that need no key. This endpoint is for AI assistants, not
+browsers: point your MCP client at it and it can search the catalog.</p>
+
+<h2>Remote endpoint</h2>
+<pre><code>https://openvine-mcp.vercel.app/mcp</code></pre>
+
+<h2>Tools</h2>
+<ul>
+  <li><code>search_apis</code> — search by text, filter by category, CORS, minimum health score.</li>
+  <li><code>get_api</code> — full detail for one API by slug or name.</li>
+  <li><code>list_categories</code> — all 51 categories with counts.</li>
+</ul>
+<p>Resource <code>openvine://stats</code> returns catalog totals.</p>
+
+<h2>Local use (stdio)</h2>
+<pre><code>npx -y openvine-mcp</code></pre>
+<p>Source: <a href="https://github.com/saintbuilds/openvine-mcp">github.com/saintbuilds/openvine-mcp</a></p>
+</body>
+</html>
