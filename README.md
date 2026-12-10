@@ -29,8 +29,14 @@ https://openvine-mcp.vercel.app/mcp
 
 ## Local (stdio)
 
-Requires Node 20+. The npm package is not published yet — until then, run
-from source:
+Requires Node 20+. The package is published on npm
+([openvine-mcp](https://www.npmjs.com/package/openvine-mcp)), so this works:
+
+```bash
+npx -y openvine-mcp
+```
+
+Or run from source:
 
 ```bash
 git clone https://github.com/saintbuilds/openvine-mcp
@@ -38,12 +44,6 @@ cd openvine-mcp
 npm install
 npm run build
 npm start
-```
-
-Once the package is published on npm, this will work instead:
-
-```bash
-npx -y openvine-mcp
 ```
 
 Claude Desktop config (`claude_desktop_config.json`) — remote, works today:
