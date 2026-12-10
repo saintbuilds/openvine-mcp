@@ -354,7 +354,7 @@ asks for one: `hello.openvine@gmail.com` (OPENVINE's public contact).
   unblocks PulseMCP auto-ingest. Glama submission needs the user's Glama
   account. mcpservers.org submission already sent, review ≤2 weeks.
 
-## Registry submission (2026-12-10, Official MCP Registry — IN PROGRESS, blocked on GitHub auth)
+## Registry submission (2026-12-10, Official MCP Registry — PUBLISHED, status active)
 - `server.json` written to repo root (commit `01ff63e`, pushed to `master`):
   `$schema` 2025-12-11 (current; 2025-07-09 is deprecated per
   `mcp-publisher validate`), name `io.github.saintbuilds/openvine-mcp`,
@@ -369,14 +369,12 @@ asks for one: `hello.openvine@gmail.com` (OPENVINE's public contact).
 - Auth: `mcp-publisher login github -token "$(gh auth token)"` REJECTED —
   the gh CLI token is an OAuth token (`gho_...`); the registry only
   accepts a PAT starting `ghp_` or `github_pat_`. Interactive device flow
-  started instead: `mcp-publisher login github` (background, waiting).
-  User must go to `https://github.com/login/device` and enter the code
-  shown by the flow (code issued 2026-12-10 ~21:40 WITA, GitHub device
-  codes expire after ~15 min). After the user authorizes, run
-  `mcp-publisher publish ~/workspace/prism/mcp/server.json` from
-  /tmp/mcp-publisher, then verify at
-  `https://registry.modelcontextprotocol.io/v0.1/servers?search=openvine-mcp`.
-- Alternative if the code expires: re-run the device flow for a fresh
-  code, or have the user create a classic PAT (`ghp_`) on github.com and
-  pass it via the secure vault flow, then
-  `mcp-publisher login github -token <PAT>`.
+  used instead: user authorized code ECBB-2EF0 at github.com/login/device
+  (~21:44 WITA).
+- PUBLISHED 2026-12-10 21:44 WITA: `mcp-publisher publish
+  ~/workspace/prism/mcp/server.json` → "Successfully published",
+  io.github.saintbuilds/openvine-mcp version 0.1.2. Verified via Registry
+  search API: status `active`, `publishedAt` 2026-12-10T13:44:48Z,
+  `isLatest: true`, count 1. (The per-server detail URL pattern 404s;
+  search is the verified check.) PulseMCP auto-ingest should pick it up
+  from the Registry now that it is listed.
