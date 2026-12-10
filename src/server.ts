@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 // OPENVINE MCP server — stdio entry point.
 //
 // Creates the server (tools + resource) and connects it over stdio, so
