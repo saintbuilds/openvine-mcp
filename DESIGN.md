@@ -353,3 +353,30 @@ asks for one: `hello.openvine@gmail.com` (OPENVINE's public contact).
   package, `server.json`, namespace `io.github.saintbuilds/openvine-mcp`) —
   unblocks PulseMCP auto-ingest. Glama submission needs the user's Glama
   account. mcpservers.org submission already sent, review ≤2 weeks.
+
+## Registry submission (2026-12-10, Official MCP Registry — IN PROGRESS, blocked on GitHub auth)
+- `server.json` written to repo root (commit `01ff63e`, pushed to `master`):
+  `$schema` 2025-12-11 (current; 2025-07-09 is deprecated per
+  `mcp-publisher validate`), name `io.github.saintbuilds/openvine-mcp`,
+  description 72 chars, version `0.1.2`, `websiteUrl`
+  `https://openvine.vercel.app`, repository `saintbuilds/openvine-mcp`
+  (id `1491233985`, source `github`), `remotes` only:
+  `[{type: "streamable-http", url: "https://openvine-mcp.vercel.app/mcp"}]`.
+  No `packages` entry on purpose: the published npm package.json has no
+  `mcpName` field, so a package entry would fail ownership verification;
+  remotes-only needs just the GitHub namespace auth. `mcp-publisher
+  validate` passes clean (v1.8.23, downloaded to /tmp/mcp-publisher).
+- Auth: `mcp-publisher login github -token "$(gh auth token)"` REJECTED —
+  the gh CLI token is an OAuth token (`gho_...`); the registry only
+  accepts a PAT starting `ghp_` or `github_pat_`. Interactive device flow
+  started instead: `mcp-publisher login github` (background, waiting).
+  User must go to `https://github.com/login/device` and enter the code
+  shown by the flow (code issued 2026-12-10 ~21:40 WITA, GitHub device
+  codes expire after ~15 min). After the user authorizes, run
+  `mcp-publisher publish ~/workspace/prism/mcp/server.json` from
+  /tmp/mcp-publisher, then verify at
+  `https://registry.modelcontextprotocol.io/v0.1/servers?search=openvine-mcp`.
+- Alternative if the code expires: re-run the device flow for a fresh
+  code, or have the user create a classic PAT (`ghp_`) on github.com and
+  pass it via the secure vault flow, then
+  `mcp-publisher login github -token <PAT>`.
