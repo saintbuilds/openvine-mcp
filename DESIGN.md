@@ -378,3 +378,27 @@ asks for one: `hello.openvine@gmail.com` (OPENVINE's public contact).
   `isLatest: true`, count 1. (The per-server detail URL pattern 404s;
   search is the verified check.) PulseMCP auto-ingest should pick it up
   from the Registry now that it is listed.
+
+## Stage 5 result (2026-12-10, announcement — draft + README done, Dev.to NOT published)
+- Dev.to draft saved to `~/workspace/prism/promo/devto-mcp-announcement.md`
+  (NOT published, NOT committed to any repo — publishing needs the user's
+  Dev.to action). 467 words, frontmatter `published: false`, title "I
+  turned my free API directory into an MCP server so AI can actually use
+  it". Voice: plain English, real builder, no em dashes, no trumpeted
+  count (no 1,312 mention at all). Covers: why the server exists, the 3
+  tools + stats resource, remote URL + npx usage with a Claude Desktop
+  config snippet, honest limits (no live re-checking, weekly + daily
+  spot-check data, read-only, no tracking), links to npm, GitHub repo,
+  remote endpoint, OPENVINE site, and the Official MCP Registry listing.
+- OPENVINE README updated (`~/workspace/prism/site/README.md`): new
+  "MCP server" section right after the intro/preview image, before
+  "The catalog" — remote URL, npx usage, 3 tools + stats resource, links
+  to the openvine-mcp repo and npm, Registry name. No other README content
+  touched (note: its catalog counts still say 1,311/679/595/780 from the
+  7 Dec re-check; updating those is the weekly re-check's job, not this
+  stage's). Commit `8695cd1c`, pushed to saintbuilds/openvine master.
+  Verified via raw.githubusercontent.com (HTTP 200, "## MCP server" at
+  line 17). No website deploy: README-only change, Vercel project is not
+  git-linked, site content untouched.
+- Still open: user publishes the Dev.to draft when ready. Glama and
+  mcpservers.org submissions pending review (Stage 4).
