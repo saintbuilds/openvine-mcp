@@ -11,7 +11,7 @@
 // Response back onto res. No framework is assumed, so the same file also
 // works under any plain Node serverless runtime.
 import { createMcpHandler } from '@modelcontextprotocol/server';
-import { createServer } from '../dist/server.js';
+import { createServer } from './server.js';
 
 const handler = createMcpHandler(() => createServer(), {
   onerror: (err) => console.error('[openvine-mcp] http error:', err),

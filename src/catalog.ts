@@ -1,11 +1,30 @@
 // Catalog access: loads data/catalog.json once and answers the queries
 // the MCP tools expose. Pure data logic, no MCP types here, so Stage 3
 // (HTTP transport) can reuse it unchanged.
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
-const CATALOG_PATH = join(dirname(fileURLToPath(import.meta.url)), '..', 'data', 'catalog.json');
+// The catalog lives in different places per transport:
+// - bundled Vercel function: <func>/data/catalog.json (files outside the
+//   .func directory are NOT deployed with the function, so the copy must
+//   live inside it — a copy at functions/data/ is invisible at runtime
+//   and the function crashes with FUNCTION_INVOCATION_FAILED)
+// - stdio / local builds: <root>/data/catalog.json (dist/../data/ or src/../data/)
+function resolveCatalogPath(): string {
+  const here = dirname(fileURLToPath(import.meta.url));
+  for (const candidate of [
+    join(here, 'data', 'catalog.json'),
+    join(here, '..', 'data', 'catalog.json'),
+  ]) {
+    if (existsSync(candidate)) return candidate;
+  }
+  throw new Error(
+    `catalog not found (looked in ${join(here, 'data', 'catalog.json')} and ${join(here, '..', 'data', 'catalog.json')})`,
+  );
+}
+
+const CATALOG_PATH = resolveCatalogPath();
 
 export interface CatalogEntry {
   slug: string;

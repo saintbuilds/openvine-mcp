@@ -1,1 +1,1 @@
-{"buildCommand":"npm run build","functions":{"api/mcp.ts":{"maxDuration":10}}}
+{"buildCommand":"npm run build"}

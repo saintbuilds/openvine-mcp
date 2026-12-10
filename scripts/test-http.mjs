@@ -1,10 +1,11 @@
-// Local end-to-end test of api/mcp.ts — the exact adapter Vercel will run.
+// Local end-to-end test of the HTTP adapter (src/http.ts, compiled to
+// dist/http.js) — the exact adapter code the Vercel bundle wraps.
 // Spins up a plain node:http server that calls the default export with
 // (req, res), then drives it with the official MCP client over
 // Streamable HTTP: initialize -> tools/list -> tools/call search_apis.
 // Run: npm run build && node scripts/test-http.mjs
 import { createServer } from 'node:http';
-import mcp from '../api/mcp.ts';
+import mcp from '../dist/http.js';
 import { Client, StreamableHTTPClientTransport } from '@modelcontextprotocol/client';
 
 const server = createServer((req, res) => {
