@@ -17,6 +17,14 @@
 //      (~/workspace/custom-connectors/custom.npm/bin/publish.py),
 //      then poll the registry until the new version is visible and its
 //      tarball returns 200 (npm metadata + CDN lag: several minutes).
+//   6. Official MCP Registry sync: bump server.json "version" to the new
+//      version, commit + push, republish with mcp-publisher
+//      (~/workspace/prism/mcp/bin/mcp-publisher, auth in
+//      ~/.config/mcp-publisher/token.json from the earlier GitHub device
+//      flow), then poll the Registry search API until the listing shows
+//      the new version with status active (5 min cap). If this step
+//      fails, the script FAILS LOUDLY (non-zero exit) — the npm publish
+//      that already happened stays as-is; never rolled back.
 //
 // Flags:
 //   --dry-run   detect the change and print exactly what WOULD happen,
@@ -48,7 +56,10 @@ const TEAM_ID = 'team_LDLo1SoOxokEPMXscNnmfPya';
 const PROJECT = 'openvine-mcp';
 const ENDPOINT = 'https://openvine-mcp.vercel.app/mcp';
 const REGISTRY = 'https://registry.npmjs.org/openvine-mcp';
+const REGISTRY_API = 'https://registry.modelcontextprotocol.io/v0.1/servers';
 const PUBLISH_HELPER = '/home/hatch/workspace/custom-connectors/custom.npm/bin/publish.py';
+const SERVER_JSON = join(ROOT, 'server.json');
+const MCP_PUBLISHER = join(ROOT, 'bin', 'mcp-publisher');
 
 const args = process.argv.slice(2);
 const DRY_RUN = args.includes('--dry-run');
@@ -138,7 +149,7 @@ const newVersion = `${maj}.${min}.${pat + 1}`;
 
 if (DRY_RUN) {
   restoreCatalog();
-  log(`DRY-RUN: change detected (or --force). WOULD bump ${pkg.version} -> ${newVersion}, rebuild, commit + push catalog + version to master, deploy Vercel production (openvine-mcp), verify ${ENDPOINT}, npm pack + publish openvine-mcp@${newVersion}, poll registry until live. Nothing was deployed, published, or committed.`);
+  log(`DRY-RUN: change detected (or --force). WOULD bump ${pkg.version} -> ${newVersion}, rebuild, commit + push catalog + version to master, deploy Vercel production (openvine-mcp), verify ${ENDPOINT}, npm pack + publish openvine-mcp@${newVersion}, poll registry until live, then update server.json version to ${newVersion}, commit + push, republish to Official MCP Registry via mcp-publisher, poll Registry listing until ${newVersion} active. Nothing was deployed, published, or committed.`);
   process.exit(0);
 }
 
@@ -231,4 +242,43 @@ while (Date.now() < regDeadline) {
 }
 if (!live) fail(`openvine-mcp@${newVersion} not live on the registry within 10 min`);
 rmSync(join(ROOT, `openvine-mcp-${newVersion}.tgz`), { force: true });
-log(`DONE: MCP data refreshed — Vercel ${depId} READY, npm openvine-mcp@${newVersion} live`);
+log(`npm openvine-mcp@${newVersion} live`);
+
+// --- step 6: Official MCP Registry sync ---------------------------------
+// The Registry listing is versioned separately from npm; without this it
+// drifts behind after the first data-driven publish. server.json is
+// bumped only AFTER the npm publish succeeded. If this step fails, fail
+// loudly — the npm publish above stays as-is, never rolled back.
+log(`syncing Official MCP Registry listing to ${newVersion}...`);
+const serverJson = JSON.parse(readFileSync(SERVER_JSON, 'utf-8'));
+serverJson.version = newVersion;
+writeFileSync(SERVER_JSON, JSON.stringify(serverJson) + '\n');
+runOk('git', ['add', 'server.json'], { cwd: ROOT });
+runOk('git', ['commit', '-m', `chore: sync registry server.json to v${newVersion}`], { cwd: ROOT });
+runOk('git', ['push', 'origin', 'master'], { cwd: ROOT });
+log(`server.json v${newVersion} committed + pushed`);
+if (!existsSync(MCP_PUBLISHER)) {
+  fail(`mcp-publisher binary missing at ${MCP_PUBLISHER} — Registry listing NOT updated. Reinstall the official mcp-publisher release there; npm openvine-mcp@${newVersion} stays live as-is.`);
+}
+const regPub = run(MCP_PUBLISHER, ['publish', SERVER_JSON], { cwd: ROOT });
+if (regPub.status !== 0) {
+  fail(`Registry republish failed (mcp-publisher exit ${regPub.status}): ${(regPub.stderr || regPub.stdout || '').trim().slice(-500)} — the stored GitHub auth (~/.config/mcp-publisher/token.json) may have expired; re-authorize via 'mcp-publisher login github' (device flow) and re-run. npm openvine-mcp@${newVersion} stays live as-is.`);
+}
+log(`Registry publish accepted for ${newVersion}, polling listing...`);
+const regApiDeadline = Date.now() + 5 * 60 * 1000;
+let listed = false;
+while (Date.now() < regApiDeadline) {
+  await new Promise((r) => setTimeout(r, 30000));
+  const res = run('curl', ['-s', '-m', '30', `${REGISTRY_API}?search=openvine-mcp`]);
+  try {
+    const doc = JSON.parse(res.stdout);
+    const entry = (doc.servers || [])[0];
+    const srv = entry && entry.server;
+    const official = entry && entry._meta && entry._meta['io.modelcontextprotocol.registry/official'];
+    const status = official && official.status;
+    if (srv && srv.version === newVersion && status === 'active') { listed = true; break; }
+    log(`Registry listing not at ${newVersion} active yet (found: ${srv ? srv.version : 'none'} / ${status || 'unknown'}), waiting...`);
+  } catch { /* retry on parse/network blips */ }
+}
+if (!listed) fail(`Registry listing did not show ${newVersion} active within 5 min — check ${REGISTRY_API}?search=openvine-mcp manually. npm openvine-mcp@${newVersion} stays live as-is.`);
+log(`DONE: MCP data refreshed — Vercel ${depId} READY, npm openvine-mcp@${newVersion} live, Registry listing ${newVersion} active`);

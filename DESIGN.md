@@ -448,8 +448,36 @@ asks for one: `hello.openvine@gmail.com` (OPENVINE's public contact).
   reports only when it deployed/published something or failed; silent
   on no-change runs. Vercel deploy / npm publish steps may surface
   approval cards; they are part of this authorized weekly refresh.
-- Known gaps (not in this automation): the Official MCP Registry
-  listing (`server.json` version) is NOT bumped or republished by the
-  refresh — it drifts behind npm after the first data refresh. Republish
-  with `mcp-publisher` when the version moves. The `0.0.0-stage`
+- Known gaps (not in this automation): the `0.0.0-stage`
   placeholder version stays in the registry; ignore it.
+
+## Registry sync in weekly refresh (2026-12-10 — DONE, wired into refresh)
+- Problem it closes: the Registry listing (`server.json` version) drifted
+  behind npm after the first data-driven publish.
+- `scripts/refresh-data.mjs` step 6, runs only AFTER a successful npm
+  publish: bumps `server.json` "version" to the new npm version, commits
+  + pushes it to master, republishes with `mcp-publisher` (binary at
+  `~/workspace/prism/mcp/bin/mcp-publisher`, durable; moved from
+  `/tmp/mcp-publisher` which is ephemeral tmpfs), then polls the Registry
+  search API (`https://registry.modelcontextprotocol.io/v0.1/servers?search=openvine-mcp`)
+  until the listing shows the new version with status `active` (5 min
+  cap). `--dry-run` prints the Registry step in its WOULD-do line.
+- The binary is in `bin/`, which is gitignored — so it is NOT committed
+  to the repo and NOT included in the npm tarball (verified: `npm pack
+  --dry-run` lists no `bin/` entry; package.json has no `files` field,
+  so npm falls back to `.gitignore`).
+- Auth: GitHub login lives in `~/.config/mcp-publisher/token.json`
+  (method `github`, from the 2026-12-10 21:44 WITA device-flow
+  authorization by the user). No expiry is recorded in the file, so its
+  validity can only be proven by a real publish; if the Registry step
+  fails in a cron run, the script FAILS LOUDLY (non-zero exit, FAIL log
+  line naming expired auth as the likely cause) and the npm publish that
+  already happened stays live — never rolled back. Recovery: re-run
+  `mcp-publisher login github` (device flow, user authorizes) and
+  re-run the refresh; do NOT start a device flow or request a PAT
+  unattended.
+- Tests 2026-12-10: `--dry-run` → no change, exit 0; modified `/tmp`
+  dataset copy + `--dry-run` → change detected, WOULD run the full chain
+  including the Registry republish to 0.1.3. No real npm or Registry
+  version was published during testing. Cron schedule unchanged
+  (Mondays 11:00 WITA, `openvine-mcp-weekly-refresh`).
