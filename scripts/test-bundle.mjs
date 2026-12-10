@@ -3,7 +3,7 @@
 // official MCP client over Streamable HTTP.
 // Run: npm run build && node scripts/test-bundle.mjs
 import { createServer } from 'node:http';
-import mcp from '../.vercel/output/functions/api/mcp.func/index.js';
+import mcp from '../.vercel/output/functions/mcp.func/index.js';
 import { Client, StreamableHTTPClientTransport } from '@modelcontextprotocol/client';
 
 const server = createServer((req, res) => {

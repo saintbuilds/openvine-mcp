@@ -8,14 +8,18 @@
 //
 // Layout produced:
 //   .vercel/output/config.json                          {"version": 3}
-//   .vercel/output/functions/api/mcp.func/index.js     esbuild bundle of api/mcp.ts
-//   .vercel/output/functions/api/mcp.func/.vc-config.json
-//   .vercel/output/functions/api/data/catalog.json     trimmed catalog (runtime fs read)
+//   .vercel/output/functions/mcp.func/index.js         esbuild bundle of api/mcp.ts
+//   .vercel/output/functions/mcp.func/.vc-config.json
+//   .vercel/output/functions/data/catalog.json         trimmed catalog (runtime fs read)
 //   .vercel/output/static/**                           copy of public/
+//
+// The function directory decides the route: functions/mcp.func serves
+// POST /mcp (the designed endpoint). functions/api/mcp.func would serve
+// /api/mcp instead — that was the first live deploy's routing mistake.
 //
 // The bundle is ESM; import.meta.url inside it points at the bundle file,
 // so catalog.ts resolves ../data/catalog.json to
-// functions/api/data/catalog.json — which is where the script copies it.
+// functions/data/catalog.json — which is where the script copies it.
 import * as esbuild from 'esbuild';
 import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -23,7 +27,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, '.vercel', 'output');
-const FUNC = join(OUT, 'functions', 'api', 'mcp.func');
+const FUNC = join(OUT, 'functions', 'mcp.func');
 
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(FUNC, { recursive: true });
@@ -55,8 +59,8 @@ writeFileSync(
 );
 
 // Catalog data: copied, not bundled — catalog.ts reads it with fs at runtime.
-mkdirSync(join(OUT, 'functions', 'api', 'data'), { recursive: true });
-cpSync(join(ROOT, 'data', 'catalog.json'), join(OUT, 'functions', 'api', 'data', 'catalog.json'));
+mkdirSync(join(OUT, 'functions', 'data'), { recursive: true });
+cpSync(join(ROOT, 'data', 'catalog.json'), join(OUT, 'functions', 'data', 'catalog.json'));
 
 // Static landing page (humans visiting the URL).
 if (existsSync(join(ROOT, 'public'))) {
