@@ -221,6 +221,84 @@ Built in `~/workspace/prism/mcp/`. No deploy, no publish, no repo.
 - Stage 4 (npm publish + directory submissions) — still blocked on the
   user's npm account (not yet created).
 
+## Stage 4 result (2026-12-10, directory submissions — DONE, 0 of 6 submitted by this agent)
+
+Every directory's live submission requirements were read first (site/repo
+docs, fetched 2026-12-10). Honest outcome: **none of the six can be
+completed from this VM** — each one needs either a published npm package,
+a web form (browser), or an account sign-in. Nothing was faked and no
+form was auto-filled by guessing endpoints.
+
+### Per-directory status
+
+| Directory | Status | Exact reason |
+| --- | --- | --- |
+| mcpservers.org | NOT submitted — needs browser | Web form only, at `mcpservers.org/submit` (fields: Server Name, Category, Short Description, Repository/Website/Docs, Official MCP Registry Name [optional], remote checkbox). Free plan, review within 2 weeks. Payload prepared below. |
+| Glama (glama.ai) | NOT submitted — needs account + browser | "Add Server" form requires a Glama account (Google/GitHub/Discord). Remote servers go in as a hosted endpoint (HTTPS + `initialize` + `tools/list` scan). Repo is NOT indexed yet — searched `glama.ai/mcp/servers?query=openvine` 2026-12-10, only an unrelated "opencine" server matched. Glama auto-discovers from GitHub, so it may appear on its own. The `submit_server` MCP tool found in search results belongs to a third-party connector (`io.github.lbesecker195/mcp-registry-search-directory`), not to Glama itself — not called. Payload prepared below. |
+| Smithery (smithery.ai) | BLOCKED — no submission path exists | Oct 31, 2026 shutdown killed the API, accounts, CLI and SDKs; `smithery.ai/new` now 404s. The site remains "a public, non-proxied directory of MCP servers, now part of Arcade.dev, with verified servers' pages showing their direct MCP URLs" and "the announcement doesn't publish a new submission process. If you need a listing there, contact Smithery or Arcade directly rather than relying on the old CLI-based publish flow, which was deprecated with the shutdown." (mcplisted.com, 2026-12-01). Even with an npm package there is no documented path. |
+| PulseMCP | BLOCKED — submissions paused | Their own submit page, read 2026-12-10: "Apologies, submissions and changes are temporarily paused. We are not accepting new MCP server or client submissions right now... publish it to the Official MCP Registry. That is the best first step even when we are not paused, and we will pick it up automatically once we are back. Last updated: September 3, 2026". The Registry path needs npm (see below). |
+| MCP.so | NOT submitted — needs browser (+ free route unconfirmed) | Web form at `mcp.so/submit` (JS-rendered; fields per Oct 2026 reports: Product name, Tagline, Tags, Website URL, repo URL, type = Remote MCP server). Live page fetched 2026-12-10 advertises only the paid tier: "A paid listing is a one-time $69 fee: it is published immediately without review and gets a verified badge, featured and priority placement and a dofollow project link." (Price rose from $39 in Oct 2026.) A free route was reported in Oct 2026 (form, reviewed, no fee) but is NOT confirmed on today's page — needs a browser check before submitting. No payment was made. |
+| modelcontextprotocol/servers (GitHub) | BLOCKED — no community list anymore; upstream needs npm | The README now says the repo holds only "the small number of reference servers maintained by the MCP steering group" and: "If you are looking for a list of MCP servers, you can browse published servers on the MCP Registry (registry.modelcontextprotocol.io)." There is no community-servers section to PR into anymore. The upstream path (Official MCP Registry via `mcp-publisher`) requires a published npm package: "the registry cross-checks npm package ownership by requiring a matching field in the published npm package's package.json" and "server.json's version and the npm package version must be identical strings." No PR was opened. |
+
+### What this agent DID do in Stage 4
+- README fix (commit `99889ba`, pushed to `master`): the README
+  advertised `npx -y openvine-mcp`, which does not resolve until the
+  package is published. It now points at the live remote endpoint and
+  the from-source stdio path, so directory scanners don't trip on a dead
+  install command. No redeploy needed (README is not in the function
+  bundle; `master` doesn't auto-deploy anyway).
+
+### Prepared submission payloads (for the browser tasks)
+All values are true facts; nothing invented. Contact email where a form
+asks for one: `hello.openvine@gmail.com` (OPENVINE's public contact).
+
+**mcpservers.org** (`mcpservers.org/submit`, free plan):
+- Server Name: `openvine-mcp`
+- Category: `Search`
+- Short Description: `MCP server for the OPENVINE directory of 1,312 verified free no-key APIs — search, detail and categories, no auth`
+- Repository, Website or Documentation: `https://github.com/saintbuilds/openvine-mcp`
+- Official MCP Registry Name: leave blank (not published yet)
+- "This server supports remote connections": YES (Streamable HTTP at `https://openvine-mcp.vercel.app/mcp`)
+
+**Glama** (`glama.ai/mcp/servers` → Add Server, needs Glama account):
+- name: `io.github.saintbuilds/openvine-mcp`
+- title: `OPENVINE`
+- description: same as above
+- transport: `streamable-http`
+- remote_url: `https://openvine-mcp.vercel.app/mcp`
+- repository_url: `https://github.com/saintbuilds/openvine-mcp`
+- website_url: `https://openvine.vercel.app`
+- license: `MIT`, version: `0.1.0`
+- tools: `search_apis, get_api, list_categories`
+- tags: `api, search, directory, developer-tools`
+- After listing: add `glama.json` (maintainer `saintbuilds`) to the repo
+  root and run the Claim ownership flow.
+
+**MCP.so** (`mcp.so/submit`, needs browser check first):
+- Type: Remote MCP server; Product name: `openvine-mcp`
+- Tagline: `MCP server for the OPENVINE free API directory`
+- Website URL: `https://openvine-mcp.vercel.app`
+- Repository URL: `https://github.com/saintbuilds/openvine-mcp`
+- Tags: `api, search, directory, developer-tools`
+- Check in the browser whether the free route still exists; if the form
+  only offers the $69 paid path, STOP and ask the user — do not pay.
+
+### What is needed next (not done here)
+1. **Browser tasks** (parent agent): submit the three prepared payloads
+   above — mcpservers.org, Glama (needs a Glama account sign-in first),
+   MCP.so (check free route first).
+2. **npm account** (user): publish the package, then the Official MCP
+   Registry (`mcp-publisher`, `server.json`, namespace
+   `io.github.saintbuilds/openvine-mcp`) unblocks PulseMCP auto-ingest.
+   Short description for the registry must be ≤100 chars; prepared:
+   `MCP server for OPENVINE: search 1,312 verified free no-key APIs, no auth`
+3. **Smithery**: no action available — contact Smithery/Arcade directly
+   if a listing there is wanted; there is no form, CLI, or API anymore.
+4. Optional extra, not in the original six: PR to
+   `punkpeye/awesome-mcp-servers` — needs a Glama badge first, and it is
+   for local (npm) servers; our server is remote, so it belongs in
+   `punkpeye/awesome-remote-mcp-servers` instead. Defer until npm exists.
+
 ## Schedule (agreed 2026-12-10)
 - Day 1 (today): research + this design — DONE.
 - Day 2–3: build stdio + HTTP server, local tests. — stdio DONE in Stage 2
