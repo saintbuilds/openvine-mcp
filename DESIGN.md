@@ -328,6 +328,25 @@ asks for one: `hello.openvine@gmail.com` (OPENVINE's public contact).
   21:25 WITA — awaiting user approval in Staged Packages. After approval,
   verify with `npx -y openvine-mcp` (pipe an MCP initialize request) and
   `npm view openvine-mcp version`.
+- CORRECTION (2026-12-10 21:27 WITA): the user pressed NOTHING — the
+  bypass-2FA token publishes DIRECTLY; the 0.0.0-stage placeholder seen right
+  after the PUT was a transitional state, not a real approval gate. The
+  "approve in Staged Packages" instruction was a misread of that stale
+  state. 0.1.0 and 0.1.1 both went live on their own ~1-2 min after the PUT.
+- v0.1.2 (2026-12-10 ~21:30 WITA): `npx openvine-mcp` was STILL broken even
+  with the shebang — the server exited 0 silently. Root cause: the entry
+  guard `process.argv[1] === join(currentDir(), 'server.js')` fails when
+  run through the npx `.bin` symlink, because argv[1] is the symlink path.
+  Fix: compare `realpathSync(process.argv[1])` against the entry file.
+  Verified via a simulated .bin symlink BEFORE publishing, then published.
+  Registry metadata showed 0.1.2 after ~5 min; the tarball URL 404'd for a
+  while after that (stale negative CDN cache — `?x=1` returned 200 while the
+  canonical URL 404'd), then went 200. Final end-to-end test 21:38 WITA:
+  real `npx -y --prefer-online openvine-mcp` downloads 0.1.2, initialize
+  responds, search_apis "weather" returns real results. NPX WORKS.
+- Lesson: always test the real `npx` path (symlink), not just `node dist/`.
+  The entry guard must use realpath. Expect several minutes of registry
+  propagation + CDN cache lag after each publish before npx sees it.
 - Repo pushed: shebang fix (0ae45d3) + tarball cleanup (2ef6016); *.tgz now
   gitignored. package.json `private` flag removed for publish.
 - Still open after npm: Official MCP Registry submission (needs live npm

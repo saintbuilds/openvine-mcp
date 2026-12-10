@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// OPENVINE MCP server — stdio entry point.
+// OPENVINE MCP server - stdio entry point.
 //
 // Creates the server (tools + resource) and connects it over stdio, so
 // Claude Desktop / MCP Inspector can run it as a local subprocess:
@@ -11,9 +11,10 @@ import { StdioServerTransport } from '@modelcontextprotocol/server/stdio';
 import { z } from 'zod';
 import { getApi, getStats, listCategories, searchApis, currentDir } from './catalog.js';
 import { join } from 'node:path';
+import { realpathSync } from 'node:fs';
 
 const SERVER_NAME = 'openvine';
-const SERVER_VERSION = '0.1.0';
+const SERVER_VERSION = '0.1.2';
 
 function textResult(obj: unknown) {
   return { content: [{ type: 'text' as const, text: JSON.stringify(obj, null, 2) }] };
@@ -111,7 +112,17 @@ process.on('uncaughtException', (err) => {
 // Only auto-start when run directly (node dist/server.js), not when
 // Stage 3 imports createServer() for its HTTP handler — and never inside
 // the CJS bundle, where the module file is bundle.cjs, not server.js.
-if (process.argv[1] === join(currentDir(), 'server.js')) {
+// Compare real paths: npx runs the server through a .bin symlink, so
+// process.argv[1] is the symlink, not dist/server.js — without realpath
+// the guard fails silently and the process exits 0 doing nothing.
+const entryFile = join(currentDir(), 'server.js');
+let invokedFile = '';
+try {
+  invokedFile = realpathSync(process.argv[1] ?? '');
+} catch {
+  invokedFile = '';
+}
+if (invokedFile === entryFile) {
   main().catch((err) => {
     console.error('[openvine-mcp] failed to start:', err);
     process.exit(1);
