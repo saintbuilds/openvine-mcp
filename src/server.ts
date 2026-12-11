@@ -14,7 +14,7 @@ import { join } from 'node:path';
 import { realpathSync } from 'node:fs';
 
 const SERVER_NAME = 'openvine';
-const SERVER_VERSION = '0.1.2';
+const SERVER_VERSION = '0.1.3';
 
 function textResult(obj: unknown) {
   return { content: [{ type: 'text' as const, text: JSON.stringify(obj, null, 2) }] };
