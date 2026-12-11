@@ -481,3 +481,33 @@ asks for one: `hello.openvine@gmail.com` (OPENVINE's public contact).
   including the Registry republish to 0.1.3. No real npm or Registry
   version was published during testing. Cron schedule unchanged
   (Mondays 11:00 WITA, `openvine-mcp-weekly-refresh`).
+
+## Addendum 2026-12-11: icon + title, v0.1.3
+
+- mcptry listing showed a default "O" because `server.json` had no
+  `icons`/`title`. Added `title: "Openvine MCP"` and
+  `icons: [{src: "https://openvine.vercel.app/assets/openvine-wordmark.png",
+  mimeType: "image/png", sizes: ["540x183"]}]` (wordmark 540x183, live 200).
+- Registry REJECTS republishing the same version ("cannot publish duplicate
+  version"), so a metadata-only change still needs a patch bump: 0.1.2 ->
+  0.1.3 across package.json + `SERVER_VERSION` + server.json, full chain
+  (rebuild, symlink test, push, Vercel production deploy, live /mcp check,
+  npm publish, Registry publish). Commits: 5628c77 (icon+title), 1b87898
+  (bump), 1d8e93c (server.json 0.1.3). Vercel deploy dpl_FYwD3timkPPPynoqZ4ALUchhMa5o
+  READY; live /mcp returns 0.1.3; npm 0.1.3 latest, tarball 200; Registry
+  0.1.3 active + isLatest, icons + title present.
+- Registry auth from 2026-12-10 had EXPIRED by 2026-12-11 12:12 WITA
+  (401 "Invalid or expired Registry JWT token"). Re-authorized via
+  `mcp-publisher login github` device flow (user authorized code 8F40-C29D
+  at github.com/login/device, 12:17 WITA); new token in
+  `~/.config/mcp-publisher/token.json`. Lesson: the stored Registry JWT
+  lasts ~1 day; do NOT assume it survives to the next publish — a cron
+  refresh that hits 401 fails loudly and needs a fresh user device-flow
+  authorization, it cannot self-heal.
+- mcptry claimed 2026-12-11 11:54 WITA ("Maintained by @saintbuilds",
+  verified), score 72 -> 77/100, security A 100/100. mcptry still showed
+  0.1.2 at 12:22 WITA — it re-syncs from the Registry on its own schedule
+  (claimed servers checked ~every 30 min), so the wordmark appears after
+  its next sync, not instantly.
+- Note: `server.json` on disk is compact (no spaces after colons) — use
+  python/json to edit its version, not sed with a spaced pattern.
