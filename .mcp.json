@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "openvine": {
+      "url": "https://openvine-mcp.vercel.app/mcp"
+    }
+  }
+}
