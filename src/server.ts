@@ -32,7 +32,7 @@ export function createServer(): McpServer {
     {
       title: 'Search free APIs',
       description:
-        'Search the OPENVINE catalog of 1,312 verified free public APIs that need no key. ' +
+        'Search the OPENVINE catalog of 1,272 verified free public APIs that need no key. ' +
         'Matches the query against API names and descriptions. Filter by category, CORS support, ' +
         'and minimum health score (0-100). Results are ordered by health score.',
       inputSchema: z.object({
