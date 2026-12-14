@@ -70,11 +70,11 @@ try {
   const c = asText(cats);
   check('list_categories returns 51', c && c.total_categories === 51 && c.categories.length === 51, c ? `top: ${c.categories[0].category} (${c.categories[0].count})` : '');
   const catSum = c ? c.categories.reduce((s, x) => s + x.count, 0) : 0;
-  check('category counts sum to 1312', catSum === 1312, `sum=${catSum}`);
+  check('category counts sum to 1174', catSum === 1174, `sum=${catSum}`);
 
   const stats = await client.readResource({ uri: 'openvine://stats' });
   const s = JSON.parse(stats.contents[0].text);
-  check('resource openvine://stats totals', s.total_apis === 1312 && s.categories === 51, `total=${s.total_apis}, cors_open=${s.cors_open}, with_sample=${s.with_sample_request}`);
+  check('resource openvine://stats totals', s.total_apis === 1174 && s.categories === 51, `total=${s.total_apis}, cors_open=${s.cors_open}, with_sample=${s.with_sample_request}`);
 
   // Bad input: limit above the 1-25 range must be a clean MCP error, not a
   // crash. The SDK returns it as an isError result (it does not throw).

@@ -14,7 +14,7 @@ import { join } from 'node:path';
 import { realpathSync } from 'node:fs';
 
 const SERVER_NAME = 'openvine';
-const SERVER_VERSION = '0.1.3';
+const SERVER_VERSION = '0.1.4';
 
 function textResult(obj: unknown) {
   return { content: [{ type: 'text' as const, text: JSON.stringify(obj, null, 2) }] };
@@ -32,7 +32,7 @@ export function createServer(): McpServer {
     {
       title: 'Search free APIs',
       description:
-        'Search the OPENVINE catalog of 1,272 verified free public APIs that need no key. ' +
+        'Search the OPENVINE catalog of 1,174 verified free public APIs that need no key. ' +
         'Matches the query against API names and descriptions. Filter by category, CORS support, ' +
         'and minimum health score (0-100). Results are ordered by health score.',
       inputSchema: z.object({

@@ -50,7 +50,7 @@ try {
   const topNames = parsed.results.map((r) => r.name);
   check(
     'search_apis weather returns genuine results',
-    parsed.total_matching >= 20 && topNames.includes('Open-Meteo Forecast'),
+    parsed.total_matching >= 20 && topNames.includes('Open-Meteo'),
     `${parsed.total_matching} matching, top: ${topNames.join(', ')}`,
   );
 
@@ -63,9 +63,9 @@ try {
   const cats = await client.callTool({ name: 'list_categories', arguments: {} });
   const catParsed = JSON.parse(cats.content[0].text);
   check(
-    'list_categories totals 1,312',
+    'list_categories totals 1,174',
     catParsed.total_categories === 51 &&
-      catParsed.categories.reduce((a, c) => a + c.count, 0) === 1312,
+      catParsed.categories.reduce((a, c) => a + c.count, 0) === 1174,
     `${catParsed.total_categories} categories`,
   );
 } catch (err) {

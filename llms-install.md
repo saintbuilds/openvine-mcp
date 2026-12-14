@@ -1,6 +1,6 @@
 # OPENVINE MCP — installation
 
-Search 1,272 verified free public APIs that need no key, from your AI assistant. Read-only, no auth, no API key, no account.
+Search 1,174 verified free public APIs that need no key, from your AI assistant. Read-only, no auth, no API key, no account.
 
 ## Remote (recommended, nothing to install)
 
