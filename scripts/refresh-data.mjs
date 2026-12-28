@@ -252,6 +252,11 @@ log(`npm openvine-mcp@${newVersion} live`);
 log(`syncing Official MCP Registry listing to ${newVersion}...`);
 const serverJson = JSON.parse(readFileSync(SERVER_JSON, 'utf-8'));
 serverJson.version = newVersion;
+const catalogTotal = JSON.parse(readFileSync(CATALOG, 'utf-8')).total;
+serverJson.description = serverJson.description.replace(
+  /search [\d,]+ verified/,
+  `search ${catalogTotal.toLocaleString('en-US')} verified`,
+);
 writeFileSync(SERVER_JSON, JSON.stringify(serverJson) + '\n');
 runOk('git', ['add', 'server.json'], { cwd: ROOT });
 runOk('git', ['commit', '-m', `chore: sync registry server.json to v${newVersion}`], { cwd: ROOT });

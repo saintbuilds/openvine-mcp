@@ -1,6 +1,6 @@
 # openvine-mcp
 
-MCP server for [OPENVINE](https://openvine.vercel.app) — a registry of 1,174
+MCP server for [OPENVINE](https://openvine.vercel.app) — a registry of 1,136
 verified free public APIs that need no key, checked one by one. This server
 lets AI assistants search that catalog, read full API details, and list
 categories through the [Model Context Protocol](https://modelcontextprotocol.io)

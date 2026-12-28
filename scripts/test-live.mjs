@@ -43,7 +43,7 @@ try {
   const s = JSON.parse(stats.contents[0].text);
   check(
     'resource openvine://stats matches site counts',
-    s.total_apis === 1312 && s.categories === 51,
+    s.total_apis === 1136 && s.categories === 51,
     `${s.total_apis} APIs, ${s.categories} categories`,
   );
 } catch (err) {

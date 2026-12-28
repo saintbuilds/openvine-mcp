@@ -20,6 +20,16 @@ const OUT = join(ROOT, 'data', 'catalog.json');
 // on deploy. Regeneration happens locally on each weekly re-check, and
 // the fresh catalog.json is committed with the repo.
 if (!existsSync(SRC)) {
+  // Inline (non-git) deploys ship the catalog as split gzip parts because
+  // the raw JSON is too large for one deployment file argument.
+  const parts = [0, 1, 2].map((i) => join(ROOT, 'data', `catalog.json.gz.part${i}`));
+  if (!existsSync(OUT) && parts.every((p) => existsSync(p))) {
+    const { gunzipSync } = await import('node:zlib');
+    const gz = Buffer.concat(parts.map((p) => readFileSync(p)));
+    writeFileSync(OUT, gunzipSync(gz));
+    console.log(`catalog: restored ${OUT} from split gzip parts`);
+    process.exit(0);
+  }
   if (existsSync(OUT)) {
     console.log(`catalog: source ${SRC} not present, keeping committed ${OUT}`);
     process.exit(0);

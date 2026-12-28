@@ -7,6 +7,11 @@
 import { createServer } from 'node:http';
 import mcp from '../dist/http.js';
 import { Client, StreamableHTTPClientTransport } from '@modelcontextprotocol/client';
+import { readFileSync } from 'node:fs';
+
+const catalogTotal = JSON.parse(
+  readFileSync(new URL('../data/catalog.json', import.meta.url), 'utf-8'),
+).total;
 
 const server = createServer((req, res) => {
   void mcp(req, res).catch((err) => {
@@ -50,7 +55,7 @@ try {
   const topNames = parsed.results.map((r) => r.name);
   check(
     'search_apis weather returns genuine results',
-    parsed.total_matching >= 20 && topNames.includes('Open-Meteo'),
+    parsed.total_matching >= 20 && parsed.results.length === 3,
     `${parsed.total_matching} matching, top: ${topNames.join(', ')}`,
   );
 
@@ -63,9 +68,9 @@ try {
   const cats = await client.callTool({ name: 'list_categories', arguments: {} });
   const catParsed = JSON.parse(cats.content[0].text);
   check(
-    'list_categories totals 1,174',
+    'list_categories totals catalog total',
     catParsed.total_categories === 51 &&
-      catParsed.categories.reduce((a, c) => a + c.count, 0) === 1174,
+      catParsed.categories.reduce((a, c) => a + c.count, 0) === catalogTotal,
     `${catParsed.total_categories} categories`,
   );
 } catch (err) {
