@@ -1,5 +1,7 @@
 # openvine-mcp
 
+[![Openvine MCP server](https://mcprush.com/badge/openvine-mcp/card.svg)](https://mcprush.com/to/openvine-mcp?ref=badge)
+
 MCP server for [OPENVINE](https://openvine.vercel.app) — a registry of 1,136
 verified free public APIs that need no key, checked one by one. This server
 lets AI assistants search that catalog, read full API details, and list
