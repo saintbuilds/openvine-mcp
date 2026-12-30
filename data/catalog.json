@@ -1,7 +1,7 @@
 {
  "generated_from": "prism-v1-verified.json",
- "generated_at": "2026-12-28T17:59:29.884Z",
- "total": 1136,
+ "generated_at": "2026-12-30T02:55:51.517Z",
+ "total": 1137,
  "entries": [
   {
    "slug": "0x",
@@ -31005,6 +31005,52 @@
    },
    "latency_ms": 15967,
    "last_checked": "2026-12-28T16:59:39Z"
+  },
+  {
+   "slug": "elek-romania-prosumer",
+   "name": "Elek Romania Prosumer",
+   "category": "Environment",
+   "description": "Registered electricity prosumers in Romania by county: counts, installed megawatts, and individual vs company breakdowns from the national regulator's tables",
+   "docs_url": "https://www.elek.ro/dezvoltatori/",
+   "health_score": 80,
+   "health_label": "Good",
+   "health_detail": {
+    "docs": 40,
+    "latency": 10,
+    "sample": 20,
+    "cors": 10,
+    "stability": 0
+   },
+   "cors": true,
+   "sample_request": "https://www.elek.ro/api/v1/prosumers.json",
+   "sample_status": 200,
+   "rate_limit": {
+    "status": "published",
+    "per_second": null,
+    "per_10s": null,
+    "per_minute": 120,
+    "per_hour": null,
+    "per_day": null,
+    "per_month": null,
+    "other": null,
+    "scope": "per_ip",
+    "burst": null,
+    "on_limit": "HTTP 429 with Retry-After seconds",
+    "note": "120 requests per 60 seconds shared across REST and MCP per IPv4 address or IPv6 /64 prefix, observed live in X-RateLimit-Limit header on 2026-12-29",
+    "source_url": "https://www.elek.ro/dezvoltatori/",
+    "last_verified": "2026-12-29"
+   },
+   "commercial_use": {
+    "status": "not_stated",
+    "attribution_required": "required",
+    "upgrade_path": null,
+    "upgrade_note": null,
+    "licence_note": "Docs state free read access with no account or API key and ask users to credit Elek with its URL plus the original source and date. No commercial-use prohibition is stated.",
+    "source_url": "https://www.elek.ro/dezvoltatori/",
+    "last_verified": "2026-12-29"
+   },
+   "latency_ms": 5436,
+   "last_checked": "2026-12-29T11:33:30Z"
   }
  ]
 }
