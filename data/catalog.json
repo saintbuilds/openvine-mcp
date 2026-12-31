@@ -1,6 +1,6 @@
 {
  "generated_from": "prism-v1-verified.json",
- "generated_at": "2026-12-30T02:55:51.517Z",
+ "generated_at": "2026-12-31T02:55:37.603Z",
  "total": 1137,
  "entries": [
   {
@@ -4820,16 +4820,16 @@
    "category": "Geocoding",
    "description": "Forward and reverse geocoding on OpenStreetMap data.",
    "docs_url": "https://nominatim.org/release-docs/latest/api/Overview/",
-   "health_score": 90,
-   "health_label": "Excellent",
+   "health_score": 80,
+   "health_label": "Good",
    "health_detail": {
     "docs": 40,
     "latency": 15,
     "sample": 20,
-    "cors": 10,
+    "cors": 0,
     "stability": 5
    },
-   "cors": true,
+   "cors": false,
    "sample_request": "https://nominatim.openstreetmap.org/search?q=Berlin&format=json&limit=1",
    "sample_status": 200,
    "rate_limit": {
@@ -4856,7 +4856,7 @@
     "upgrade_path": "none"
    },
    "latency_ms": 3555,
-   "last_checked": "2026-12-28T16:25:58Z"
+   "last_checked": "2026-12-30T23:23:13Z"
   },
   {
    "slug": "onwater",
