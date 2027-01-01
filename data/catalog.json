@@ -1,6 +1,6 @@
 {
  "generated_from": "prism-v1-verified.json",
- "generated_at": "2026-12-31T02:55:37.603Z",
+ "generated_at": "2027-01-01T02:55:48.989Z",
  "total": 1137,
  "entries": [
   {
@@ -23,7 +23,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Standard plan approximately 5 RPS shared across all endpoints; Custom plan supports higher throughput",
     "on_limit": "Requests over the limit are rejected; retry needed (docs recommend exponential backoff)",
     "per_day": null,
@@ -42,7 +42,7 @@
     "upgrade_note": "Service terms incorporate the pricing page at 0x.org/pricing, which offers plans",
     "licence_note": "API License Agreement grants a licence to use the API solely for the licensee's business purposes; selling, reselling, renting or otherwise commercialising the API or ZeroEx data itself is prohibited",
     "source_url": "https://0x.org/legal/api-license-agreement",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 3668,
    "last_checked": "2026-12-28T16:25:14Z"
@@ -67,7 +67,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Limits apply to LLM endpoints only: /api/ask 5/min and 50/day per IP; MCP ask_alpha 10/min and 100/day; read-only endpoints have no limit; site-wide LLM daily spend cap returns 503 (resets KST midnight)",
     "on_limit": "429 + Retry-After",
     "per_day": 50,
@@ -86,7 +86,7 @@
     "upgrade_note": null,
     "licence_note": "Citation policy asks for an inline link to the source URL; the page says nothing about commercial use of API data",
     "source_url": "https://alpha.moss.land/developers",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 5963,
    "last_checked": "2026-12-28T15:37:38Z"
@@ -111,7 +111,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs mention IP rate limits and daily key quotas set by the operator, no number; HTTP 429 includes Retry-After",
     "on_limit": null,
     "per_day": null,
@@ -130,7 +130,7 @@
     "upgrade_note": null,
     "licence_note": null,
     "source_url": "https://banipool.com/en/terms",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 4608,
    "last_checked": "2026-12-28T15:37:38Z"
@@ -159,9 +159,9 @@
     "attribution_required": "yes",
     "upgrade_path": "paid_tier",
     "upgrade_note": "Commercial use requires a separate, written enterprise data licence agreement executed with Binance; no price is published",
-    "licence_note": "Binance Vision Dataset Terms v1.0 (26 Aug 2026): datasets under CC BY-NC-SA 4.0, commercial licensing strictly excluded, redistributed derivatives must attribute Binance Vision and stay under CC BY-NC-SA 4.0",
+    "licence_note": "Binance Vision Dataset Terms v1.1 (21 Dec 2026): datasets under CC BY-NC-SA 4.0 with an added permission for expressly permitted personal trading; other commercial licensing is excluded and requires a separate written enterprise data licence, and redistributed derivatives must attribute Binance Vision and stay under CC BY-NC-SA 4.0",
     "source_url": "https://data.binance.vision/Binance_Vision-Terms_of_Use.pdf",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 10483,
    "last_checked": "2026-12-28T15:37:43Z"
@@ -186,7 +186,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "API description read; no rate limit stated (no key, no signup, open CORS)",
     "on_limit": null,
     "per_day": null,
@@ -205,7 +205,7 @@
     "upgrade_note": null,
     "licence_note": null,
     "source_url": "https://blazephoenix.xyz/api",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 4466,
    "last_checked": "2026-12-28T15:37:46Z"
@@ -230,7 +230,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Limits stated only for advertising endpoints: 2 requests/min/IP for most, 10 requests/min/IP for ad submit/activate; core lottery endpoints state no limit",
     "on_limit": "429 Rate limit exceeded",
     "per_day": null,
@@ -249,7 +249,7 @@
     "upgrade_note": null,
     "licence_note": null,
     "source_url": "https://blocklottos.com/terms",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 4769,
    "last_checked": "2026-12-28T15:37:48Z"
@@ -280,7 +280,7 @@
     "upgrade_note": null,
     "licence_note": "API Terms of Service (13 Aug 2026): permitted use is retrieving public blockchain information and current market prices for display on your own site; you shall not commercialise (sell, rent or lease), copy, store or cache the Blockchain Content except as allowed, and shall not disclose it to third parties beyond employees and authorised service providers",
     "source_url": "https://www.blockchain.com/static/pdf/APITermsOfService_Aug-13-2026.pdf",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 10279,
    "last_checked": "2026-12-28T15:37:54Z"
@@ -305,7 +305,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs page for the prices API redirects to a generic Coinbase App APIs welcome page with no rate limit info; the CDP v2 rate-limits page covers other products/operations, none for the prices endpoint",
     "on_limit": null,
     "per_day": null,
@@ -324,7 +324,7 @@
     "upgrade_note": "CDP terms describe paid services and fees; no price stated for the prices API",
     "licence_note": null,
     "source_url": "https://www.coinbase.com/en-fr/legal/developer-platform/terms-of-service?country=US&currency=USD&mobile=false&japan_bespoke_content=false&logged_in=false",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 10313,
    "last_checked": "2026-12-28T15:37:59Z"
@@ -349,7 +349,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Demo (free) plan: 100 calls/min (raised from 30 on 2026-05-17 per provider changelog) and 10,000 calls/month; keyless public API is about 5 calls/min per IP",
     "on_limit": null,
     "per_day": null,
@@ -368,7 +368,7 @@
     "upgrade_note": "Commercial rights start on the Basic paid plan; Demo (free) plan includes no commercial rights",
     "licence_note": "Demo (free) plan includes no commercial rights; standard commercial rights are included in all paid self-serve plans (Basic, Analyst, Lite, Pro, Pro+ and Enterprise); publicly displayed data must prominently credit CoinGecko",
     "source_url": "https://support.coingecko.com/articles/1043089972-what-are-the-differences-between-commercial-and-custom-licenses",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 10615,
    "last_checked": "2026-12-28T15:38:03Z"
@@ -437,9 +437,9 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
-    "note": "Docs say 'no strict rate limit' and recommend around one request per second for fair usage (a recommendation, not an enforced limit)",
-    "on_limit": null,
+    "last_verified": "2027-01-01",
+    "note": "Docs say no monthly quota and to keep steady polling to about one request per second; sending far more can get HTTP 429",
+    "on_limit": "HTTP 429 for a moment; wait and retry",
     "per_day": null,
     "per_hour": null,
     "per_minute": null,
@@ -456,7 +456,7 @@
     "upgrade_note": null,
     "licence_note": "Terms of Use: copying, redistributing, or commercial use of content is prohibited without CoinLore's express written consent",
     "source_url": "https://www.coinlore.com/terms-of-use",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 4975,
    "last_checked": "2026-12-28T15:38:15Z"
@@ -481,7 +481,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free tier: 20,000 calls/month, 10 requests/second per IP across all plans; free tier is personal use only",
     "on_limit": "At a limit the API answers 429 or 402 with a message that names the limit",
     "per_day": null,
@@ -497,10 +497,10 @@
     "status": "conditional",
     "attribution_required": "yes",
     "upgrade_path": "paid_tier",
-    "upgrade_note": "Commercial use starts with the Starter plan at $99 per month; showing data to customers or redistributing needs Enterprise",
-    "licence_note": "Free plan is personal use only; Starter and above carry an internal commercial licence; every plan must show a Powered by CoinPaprika credit under the API terms",
+    "upgrade_note": "Commercial use starts with the Starter plan at $99 per month; customer-facing use from Pro, redistribution or a second product needs Enterprise",
+    "licence_note": "Free plan is personal use only; Starter carries an internal commercial licence and Pro and above cover one customer-facing product; every plan must show a Powered by CoinPaprika credit under the API terms",
     "source_url": "https://coinpaprika.com/api/pricing",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 10988,
    "last_checked": "2026-12-28T15:38:19Z"
@@ -525,7 +525,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free plan: 5 requests/second, 20,000 credits per allowance period; higher tiers up to 6,000/min",
     "on_limit": null,
     "per_day": null,
@@ -542,9 +542,9 @@
     "attribution_required": "yes",
     "upgrade_path": "paid_tier",
     "upgrade_note": "API services are offered under subscription models (Free plus paid plans on coinranking.com); no price stated on the terms page",
-    "licence_note": "API Terms and Conditions: data is primarily for the user's internal use but may be shared publicly; permitted purposes include analysing market trends, managing portfolios, developing internal applications and generating reports; reselling the data requires Coinranking's prior written consent; the user must clearly indicate in their application that the data originates from Coinranking",
+    "licence_note": "API Terms and Conditions (updated 29 Dec 2026): data is primarily for internal use but may be shared publicly; permitted purposes include analysing market trends, managing portfolios, developing internal applications and generating reports; reselling requires prior written consent and a unique key per authorised party; Free plan users must clearly show the data comes from Coinranking, paid users are not required to",
     "source_url": "https://support.coinranking.com/article/131-api-terms-conditions",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 12161,
    "last_checked": "2026-12-28T15:38:25Z"
@@ -569,7 +569,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs home page read; no rate limit stated and no limits page found",
     "on_limit": null,
     "per_day": null,
@@ -588,7 +588,7 @@
     "upgrade_note": "No plans or tiers; fees are per payment only, no setup or monthly fees",
     "licence_note": "Crypto payment gateway for merchants: accept crypto payments at checkout, fees from 1% down to 0.25% per payment",
     "source_url": "https://www.cryptapi.io/",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 7761,
    "last_checked": "2026-12-28T15:38:35Z"
@@ -613,12 +613,12 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
-    "note": "Free (no key): 240 requests/min per address; Plus 1,000/day; Pro 100,000/month; API & Team unmetered at 240/min per key",
-    "on_limit": null,
+    "last_verified": "2027-01-01",
+    "note": "Free (no key or free key): 1,200 requests/min per address or key; API Hour/Plus 5,000/day; API Live/Pro 1,000,000/month; API & Team no monthly limit at 1,200/min per key",
+    "on_limit": "HTTP 429 over 1,200 requests a minute",
     "per_day": null,
     "per_hour": null,
-    "per_minute": 240,
+    "per_minute": 1200,
     "per_month": null,
     "per_second": null,
     "scope": "per_ip",
@@ -626,13 +626,13 @@
     "status": "published"
    },
    "commercial_use": {
-    "status": "conditional",
+    "status": "allowed",
     "attribution_required": "yes",
     "upgrade_path": "paid_tier",
-    "upgrade_note": "Commercial use of CryptoKeyhole's own derived series is an API and Team plan feature; prices on the pricing page",
-    "licence_note": "Free charts' data is licensed under CC BY 4.0, reuse with the credit Source: CryptoKeyhole and a link to the chart; the plans table states Free, Plus and Pro are for personal use",
+    "upgrade_note": "Paid plans add hourly and live data; building CryptoKeyhole's own series into a product is an API & Team feature, $99 a month on the data-access page",
+    "licence_note": "Free charts' data is licensed CC BY 4.0, commercial use included, with Source: CryptoKeyhole credit and a link to the chart; paid-plan series have plan-specific reuse limits and reselling the data as a dataset is not allowed",
     "source_url": "https://cryptokeyhole.com/data-access/",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 6510,
    "last_checked": "2026-12-28T15:38:36Z"
@@ -657,7 +657,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free API key: 30 req/min, 100K credits/month; keyless: 15 req/min per IP, 10K credits/30 days",
     "on_limit": "429 with Retry-After header (rate); 402 when credit allowance is spent",
     "per_day": null,
@@ -676,7 +676,7 @@
     "upgrade_note": "Commercial use only on plans other than Free; Dev plan from $30/month",
     "licence_note": "API Terms of Use: you are eligible to use the API for Commercial use only in Plans other than Free; every app must prominently display Powered by DexPaprika",
     "source_url": "https://dexpaprika.com/api/terms",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 17810,
    "last_checked": "2026-12-28T15:38:42Z"
@@ -701,7 +701,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": null,
     "on_limit": null,
     "per_day": null,
@@ -720,7 +720,7 @@
     "upgrade_note": null,
     "licence_note": "Permitted only to cite individual DPMI index levels and editorial statements derived from them with the source Dudelytics DPMI and a link where possible; mirroring or re-hosting the JSON files, selling or white-labeling the data feed, and redistributing third-party raw data are not covered by this permission",
     "source_url": "https://dudelytics.com/en/dpmi/data/",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 4301,
    "last_checked": "2026-12-28T15:38:44Z"
@@ -745,7 +745,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state 'No key, no registration, no rate limit'",
     "on_limit": null,
     "per_day": null,
@@ -764,7 +764,7 @@
     "upgrade_note": null,
     "licence_note": "Dataset published under CC BY 4.0: you may copy, redistribute, adapt and build upon it, including commercially, provided you give appropriate credit and link back to the source",
     "source_url": "https://fraudcoins.com/data/",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 6198,
    "last_checked": "2026-12-28T15:38:48Z"
@@ -789,7 +789,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Public endpoints: 200 requests per 10 seconds per endpoint, per IP (docs Frequency limit rule table).",
     "on_limit": null,
     "per_day": null,
@@ -804,7 +804,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://web3.gate.com/api-service-agreement",
     "status": "conditional",
@@ -834,7 +834,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Gemini's own API Agreement: public API entry points up to 120 requests per minute; private entry points up to 600 requests per minute; recommends not exceeding 1 req/s public and 5 req/s private. Source is Gemini's API Agreement as filed in court (archive.org mirror); the provider-hosted docs index page read states no limit. Third-party summaries of Gemini's docs also mention a burst of 5 queued requests, but that figure was not seen in the provider document itself.",
     "on_limit": null,
     "per_day": null,
@@ -848,7 +848,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://www.gemini.com/legal/gemini-moonbase-user-agreement",
     "status": "conditional",
@@ -878,7 +878,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Kraken support states public endpoints are rate-limited by IP and staying at 1 request per second or less remains within the limits. docs.kraken.com also documents counter-based tiers (Starter 15, Intermediate 20, Pro 20, decaying per second) for keyed endpoints.",
     "on_limit": "Additional calls would be restricted for a few seconds",
     "per_day": null,
@@ -892,7 +892,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://www.kraken.com/legal/global-terms",
     "status": "conditional",
@@ -966,7 +966,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Keyless market-data endpoints: 60 requests/min per IP; paper-trading free key: 120/min per key.",
     "on_limit": null,
     "per_day": null,
@@ -980,7 +980,7 @@
    },
    "commercial_use": {
     "attribution_required": "no",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://marginpad.io/free-crypto-api/",
     "status": "allowed",
@@ -1087,7 +1087,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state rate limits are enforced but state no number; higher limits via Mempool Enterprise.",
     "on_limit": "If you exceed these limits, you will get an HTTP 429 error.",
     "per_day": null,
@@ -1101,7 +1101,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://mempool.space/docs/api/rest",
     "status": "not_stated",
@@ -1131,7 +1131,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider site states up to 300 requests per minute per IP address.",
     "on_limit": "Returns HTTP 429 with a Retry-After header",
     "per_day": null,
@@ -1145,7 +1145,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://monerometrics.net",
     "status": "not_stated",
@@ -1175,7 +1175,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider docs: REST routes allow 30-120 requests/min per IP depending on route (except /api/search/featured); MCP 60/min per IP; free key 600/min per route. Recorded 60/min is the headline read-endpoint figure; the per-route range is 30-120/min.",
     "on_limit": null,
     "per_day": null,
@@ -1189,7 +1189,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "CC-BY-4.0 stated in the OpenAPI info block",
     "source_url": "https://openchainbench.com/api/openapi.json",
     "status": "allowed",
@@ -1219,7 +1219,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider Quickstart states no account or key needed; data is rebuilt every 4 seconds and polling faster returns the same answer; no numeric limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -1233,7 +1233,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://optimistfi.com/terms",
     "status": "allowed",
@@ -1263,7 +1263,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Hobbyist tier: 30 requests/min, 50,000/month. Current docs describe a paid-only API; an older Sharpe page listed a Free tier at 30/min, 10,000/month; a 7-day trial allows 250 requests at 10 req/min.",
     "on_limit": "Both limits return a 429: per-minute type rate_limit_exceeded, monthly quota type monthly_quota_exceeded",
     "per_day": null,
@@ -1277,7 +1277,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://www.sharpe.ai/docs/free-api",
     "status": "conditional",
@@ -1307,7 +1307,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Keyless lookups: 2,500 per UTC day per IP; free key: 75,000 requests/month. Source is the provider's llms.txt, not the docs page itself.",
     "on_limit": "429 with Retry-After (seconds to 00:00 UTC)",
     "per_day": 2500,
@@ -1321,7 +1321,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://sochain.com/docs",
     "status": "not_stated",
@@ -1351,7 +1351,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": 60,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider docs: 'Each IP address may make up to 5 requests a second, with short bursts of up to 60 more.'",
     "on_limit": "HTTP 429 Too Many Requests",
     "per_day": null,
@@ -1365,7 +1365,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://sololuck.io/api",
     "status": "not_stated",
@@ -1395,7 +1395,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Address-check endpoint limited to 10 requests per minute per IP; FAQ states only per-IP rate limits apply (no global figure given).",
     "on_limit": null,
     "per_day": null,
@@ -1409,7 +1409,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://tronorb.com/developers/api",
     "status": "allowed",
@@ -1439,7 +1439,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider pricing page: 'Anonymous 60 req/min'; partner key: 600 req/min. Per-IP scope not stated on the pricing page.",
     "on_limit": null,
     "per_day": null,
@@ -1453,7 +1453,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://wealthville.net/developers",
     "status": "allowed",
@@ -1483,7 +1483,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Default for all endpoints; /api/v4/public/* allows 20,000 per 10 seconds; trade-account 12,000; main-account 1,000.",
     "on_limit": "HTTP 429",
     "per_day": null,
@@ -1498,7 +1498,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://help.whitebit.com/hc/en-gb/articles/21922302527773-Historical-Market-Data",
     "status": "not_allowed",
@@ -1574,26 +1574,26 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
-    "note": "Free plan: 10 requests/min, 300 requests/month (monthly allowance per the provider's API specification)",
+    "last_verified": "2027-01-01",
+    "note": "Free plan lists No Per-Minute Limit and no requests/month; Small plan is 5,000 requests/month",
     "on_limit": "429 with rate limit headers until quota resets at the start of the next month",
     "per_day": null,
     "per_hour": null,
-    "per_minute": 10,
-    "per_month": 300,
+    "per_minute": null,
+    "per_month": null,
     "per_second": null,
-    "scope": "per_key",
+    "scope": "unknown",
     "source_url": "https://allratestoday.com/pricing",
-    "status": "published"
+    "status": "not_published"
    },
    "commercial_use": {
     "status": "conditional",
     "attribution_required": "yes",
     "upgrade_path": "paid_tier",
     "upgrade_note": "Commercial use starts on the Small plan from 4.99 euros per month",
-    "licence_note": "Free tier and keyless official-rate endpoints must not be used in a commercial product, a paid service or a public display; central-bank dataset under CC BY-NC 4.0. Keyless public display requires a visible link to AllRatesToday; keyed use needs no attribution except on public displays",
+    "licence_note": "Free tier and keyless official-rate endpoints must not be used in a commercial product, a paid service or a public display; exception: open ECB endpoint, /api/compat/ endpoints and embeddable widgets may be used commercially without a key with a visible link. Keyless public display and free-key display require a visible link to AllRatesToday; paid plans need no link",
     "source_url": "https://allratestoday.com/terms/",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 5216,
    "last_checked": "2026-12-28T15:40:06Z"
@@ -1662,7 +1662,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": null,
     "on_limit": null,
     "per_day": null,
@@ -1681,7 +1681,7 @@
     "upgrade_note": "Privacy policy notes an API and price monitor are offered to companies under their own plans; no price stated",
     "licence_note": null,
     "source_url": "https://cambio-uruguay.com",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 6272,
    "last_checked": "2026-12-28T15:40:09Z"
@@ -1706,7 +1706,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": null,
     "on_limit": null,
     "per_day": null,
@@ -1725,7 +1725,7 @@
     "upgrade_note": "Government open-data service, no pricing anywhere",
     "licence_note": null,
     "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 9985,
    "last_checked": "2026-12-28T16:25:18Z"
@@ -1750,7 +1750,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs say 'Heavy automated use is rate-limited' but state no number; ask to cache at least one minute",
     "on_limit": null,
     "per_day": null,
@@ -1769,7 +1769,7 @@
     "upgrade_note": null,
     "licence_note": "You are welcome to use CROZAX figures in articles, reports, videos, classes and apps, free of charge, with a visible link back to the page the number came from; API users must show Data: CROZAX with a link next to the numbers and must not resell the data as their own feed",
     "source_url": "https://crozax.com/press#api",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 5029,
    "last_checked": "2026-12-28T15:40:15Z"
@@ -1794,7 +1794,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Repo migrated to exchange-api; title states 'No Rate Limits'",
     "on_limit": null,
     "per_day": null,
@@ -1813,7 +1813,7 @@
     "upgrade_note": null,
     "licence_note": "Repository migrated to fawazahmed0/exchange-api, licensed under CC0-1.0 (public domain dedication)",
     "source_url": "https://github.com/fawazahmed0/exchange-api",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 4852,
    "last_checked": "2026-12-28T15:40:20Z"
@@ -1838,7 +1838,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": 240,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free tier: about 1,000 requests/day from one address, short bursts up to 240/min",
     "on_limit": "HTTP 429; wait the seconds in the Retry-After header",
     "per_day": 1000,
@@ -1857,7 +1857,7 @@
     "upgrade_note": "A Pro tier with higher limits is planned but not available yet; no price stated",
     "licence_note": "Feed licence field: Free to use, including commercially, with a visible link to Daleelak",
     "source_url": "https://getdaleelak.com/en/api",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 9037,
    "last_checked": "2026-12-28T15:40:24Z"
@@ -1882,7 +1882,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": null,
     "on_limit": "HTTP 429 with Retry-After header",
     "per_day": null,
@@ -1901,7 +1901,7 @@
     "upgrade_note": null,
     "licence_note": "Terms: the API is free and can be used on personal and commercial sites; a visible clickable link to dolarkac.com is required wherever data is shown; reselling the data as a paid data service or bulk copying is prohibited, while the daily closing dataset is CC BY 4.0 and may be used commercially with attribution",
     "source_url": "https://dolarkac.com/gelistirici-api",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 8698,
    "last_checked": "2026-12-28T15:40:25Z"
@@ -1926,7 +1926,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs offer up to 100,000 free requests with an API key (no time window stated) and per-request result caps (100 unauthenticated / 1500 authenticated); no numeric rate limit stated",
     "on_limit": null,
     "per_day": null,
@@ -1945,7 +1945,7 @@
     "upgrade_note": null,
     "licence_note": null,
     "source_url": "https://docs.awesomeapi.com.br/api-de-moedas",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 3607,
    "last_checked": "2026-12-28T16:25:20Z"
@@ -1970,8 +1970,8 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
-    "note": "Free account: 5,000 requests/month at 10 requests/minute",
+    "last_verified": "2027-01-01",
+    "note": "Free account: 5,000 requests/month at 10 requests/minute; keyless per IP: 10 requests/minute and 100 requests/hour",
     "on_limit": null,
     "per_day": null,
     "per_hour": null,
@@ -1989,7 +1989,7 @@
     "upgrade_note": "Paid plans (Basic, Plus, Pro) receive live rates and need no credit; no prices stated on the docs page",
     "licence_note": "FAQ: Commercial display on your own website or app, Free requires visible linked credit near rates, paid plans need no credit, no redistribution",
     "source_url": "https://exchangerate.dev/docs",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 6886,
    "last_checked": "2026-12-28T15:40:39Z"
@@ -2014,7 +2014,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs say requests are rate-limited to prevent abuse but state no number; no monthly or daily caps",
     "on_limit": null,
     "per_day": null,
@@ -2033,7 +2033,7 @@
     "upgrade_note": null,
     "licence_note": "FAQ: Is the API free for commercial use? Yes, including in paid products and the reports and exports they produce; blended rates are Frankfurter's own calculation, provider endpoints remain subject to that provider's terms; credit is not required but appreciated",
     "source_url": "https://frankfurter.dev/",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 5782,
    "last_checked": "2026-12-28T15:40:41Z"
@@ -2058,13 +2058,13 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
-    "note": "Free tier: 100 anonymous requests per day; paid plans 5,000/50,000/250,000 per month",
+    "last_verified": "2027-01-01",
+    "note": "Free tier: 1,000 calls/month, 100/day, 5/min with email sign-up; anonymous calls 100 requests/day; paid plans 5,000/50,000/250,000 per month",
     "on_limit": null,
     "per_day": 100,
     "per_hour": null,
-    "per_minute": null,
-    "per_month": null,
+    "per_minute": 5,
+    "per_month": 1000,
     "per_second": null,
     "scope": "unknown",
     "source_url": "https://fxpeek.com/en/api",
@@ -2075,9 +2075,9 @@
     "attribution_required": "not_stated",
     "upgrade_path": "paid_tier",
     "upgrade_note": "Commercial internal use is allowed on the API Pro plan from $19 per month; Starter from $5 per month, Business $59 per month",
-    "licence_note": "API Pro boundary: commercial internal use is allowed, custom sources, formal SLA, and official settlement proof are not included; the JSON and CSV endpoints need a paid x-api-key",
+    "licence_note": "API Pro boundary: commercial internal use is allowed, custom sources, formal SLA, and official settlement proof are not included; anonymous JSON/CSV calls are free to 100 requests/day, longer history or higher volume needs a paid x-api-key",
     "source_url": "https://fxpeek.com/en/api",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 8456,
    "last_checked": "2026-12-28T15:40:42Z"
@@ -2102,7 +2102,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider docs read in full; no request rate limit stated, only a data-size limit ('400 Bad Request - Limit exceeded').",
     "on_limit": null,
     "per_day": null,
@@ -2116,7 +2116,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "http://api.nbp.pl/en.html",
     "status": "not_stated",
@@ -2169,7 +2169,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider docs state 'sin API key, sin registro, sin límites agresivos' (no key, no registration, no aggressive limits); no numeric limit stated; contact for higher limits.",
     "on_limit": null,
     "per_day": null,
@@ -2183,7 +2183,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "CC-BY 4.0",
     "source_url": "https://paralelo.bo/api",
     "status": "allowed",
@@ -2213,7 +2213,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free plan: 100 requests/month (ratesapi.io serves exchangeratesapi.io pricing). After 100% of the monthly allowance is reached, overage fees apply rather than a hard block.",
     "on_limit": null,
     "per_day": null,
@@ -2227,7 +2227,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://ratesapi.io",
     "status": "conditional",
@@ -2257,7 +2257,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Page is a data index, not an API rate-limit doc; no limit stated",
     "on_limit": null,
     "per_day": null,
@@ -2276,7 +2276,7 @@
     "upgrade_note": "Free dataset page, no paid tier mentioned",
     "licence_note": "Published under Creative Commons Attribution 4.0 (CC BY 4.0); cite as Global Solo Banking Access Index with a link to the page",
     "source_url": "https://www.globalsolo.global/data/banking-access-index",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 9018,
    "last_checked": "2026-12-28T15:41:05Z"
@@ -2301,7 +2301,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Main API: 120 requests/min per key; public tools (herramientas): 60/min per IP (VIES 20/min)",
     "on_limit": null,
     "per_day": null,
@@ -2320,7 +2320,7 @@
     "upgrade_note": "API is included in the single plan at 12 euros per month plus VAT, after a 30-day free trial",
     "licence_note": null,
     "source_url": "https://contix.es/api/#herramientas",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 8731,
    "last_checked": "2026-12-28T15:41:13Z"
@@ -2345,7 +2345,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "README states 'No Rate limits'",
     "on_limit": null,
     "per_day": null,
@@ -2364,7 +2364,7 @@
     "upgrade_note": null,
     "licence_note": "Licensed under Creative Commons Zero v1.0 Universal (CC0-1.0), a public domain dedication with no attribution requirement",
     "source_url": "https://github.com/fawazahmed0/exchange-api",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 8563,
    "last_checked": "2026-12-28T15:41:14Z"
@@ -2389,7 +2389,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": null,
     "on_limit": "HTTP 429 with a plain message",
     "per_day": null,
@@ -2408,7 +2408,7 @@
     "upgrade_note": "Higher volumes, guaranteed availability or a commercial arrangement are available via the business page; no price stated",
     "licence_note": null,
     "source_url": "https://estimatetax.net/api/",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 7918,
    "last_checked": "2026-12-28T15:41:15Z"
@@ -2433,7 +2433,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs say the open access endpoint is rate limited but state no number; suggest once per hour to avoid it; 429 then a 20-minute block (keyed Free plan is 1,500 requests/month, Pro 30,000/month)",
     "on_limit": null,
     "per_day": null,
@@ -2452,7 +2452,7 @@
     "upgrade_note": "Pro API from $10 per month",
     "licence_note": "You are welcome to cache the data and to use it for either personal or commercial currency conversion purposes; you are not allowed to re-distribute it",
     "source_url": "https://www.exchangerate-api.com/docs/free",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 8227,
    "last_checked": "2026-12-28T15:41:28Z"
@@ -2489,7 +2489,7 @@
     "on_limit": null,
     "note": "Free public tier states no numeric limit; paid Hobbyist tier is 1 request per second.",
     "source_url": "https://filingfirehose.com",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": {
     "status": "conditional",
@@ -2498,7 +2498,7 @@
     "upgrade_note": "Paid tiers from $29 per month (Hobbyist), Pro $99 per month, Quant $299 per month",
     "licence_note": "Terms of Service: you may use the parsed data internally and in published research that cites the source (data: FilingFirehose); you may not republish bulk structured datasets except as expressly permitted, and reselling, sublicensing or redistributing API access needs written consent; the underlying SEC filings are public-domain US government records",
     "source_url": "https://www.filingfirehose.com/terms",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 5754,
    "last_checked": "2026-12-28T15:41:28Z"
@@ -2523,7 +2523,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs say 'about 60 requests per minute per IP, best effort'",
     "on_limit": null,
     "per_day": null,
@@ -2542,7 +2542,7 @@
     "upgrade_note": "Paid per-call access over x402 may be added later for heavier use; it is not live",
     "licence_note": "The data is the MIT-licensed prop-firm-rules dataset",
     "source_url": "https://floorguard-kappa.vercel.app/api/",
-    "last_verified": "2026-12-07"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 9601,
    "last_checked": "2026-12-28T15:41:28Z"
@@ -2567,7 +2567,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider docs page read in full; no rate limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -2581,7 +2581,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://grizzlybulls.com/economic-data-api",
     "status": "not_stated",
@@ -2611,7 +2611,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider docs page read in full; no rate limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -2625,7 +2625,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Data from the MIT-licensed QuantumByteStudios/gst-hsn-sac-codes dataset",
     "source_url": "https://gst-hsn-sac-api.vercel.app/docs",
     "status": "allowed",
@@ -2655,7 +2655,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider GitHub README read; no rate limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -2669,7 +2669,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://github.com/kaustubhk24/Indian-Banks-Data",
     "status": "not_stated",
@@ -2699,7 +2699,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Keyless: 60 requests/min and 200/day; free key: 120/min and 2,000/day; paid: 600/min with no daily cap.",
     "on_limit": null,
     "per_day": 200,
@@ -2713,7 +2713,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://liquilens.in/developers/",
     "status": "conditional",
@@ -2743,7 +2743,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Full OpenAPI spec read; no rate limit mentioned.",
     "on_limit": null,
     "per_day": null,
@@ -2757,7 +2757,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://mypayslip.lk/openapi.json",
     "status": "not_stated",
@@ -2787,7 +2787,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider docs read in full; no request rate limit stated, only a data-size limit ('400 Bad Request - Limit exceeded').",
     "on_limit": null,
     "per_day": null,
@@ -2801,7 +2801,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://api.nbp.pl/en.html",
     "status": "not_stated",
@@ -2831,7 +2831,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider docs: 'Free, no API key, CORS enabled, 60 requests a minute.'",
     "on_limit": null,
     "per_day": null,
@@ -2845,7 +2845,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://www.orionsoftlimited.com/developers",
     "status": "not_stated",
@@ -2875,7 +2875,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "No monthly quota; stay under 60 requests per 10 seconds per address.",
     "on_limit": "HTTP 429 for 10 seconds",
     "per_day": null,
@@ -2890,7 +2890,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "CC BY 4.0",
     "source_url": "https://numbers.sg/developers/",
     "status": "allowed",
@@ -2920,7 +2920,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider docs (Limity section): 60 requests/min per IP, 2,000 requests/day per IP; 5 requests for a non-existent number in 10 min = 1h block.",
     "on_limit": "429 , limit exceeded (60/min, 2000/day) or block",
     "per_day": 2000,
@@ -2934,7 +2934,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://ksefekburczymucha.pl/api/bank/",
     "status": "not_stated",
@@ -2964,7 +2964,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider guide lists the Markets API as 'Unlimited' with 'No usage limits'.",
     "on_limit": null,
     "per_day": null,
@@ -2978,7 +2978,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://predscope.com/api/markets.json",
     "status": "not_stated",
@@ -3008,10 +3008,10 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
-    "note": "Provider docs: 'Past 120 requests a minute, an address gets a 429 and the delay to wait. An answer served by the cache does not count.'",
+    "last_verified": "2027-01-01",
+    "note": "Provider docs: 'Past 120 requests a minute or 20,000 a day, an address gets a 429 and the delay to wait. An answer served by the cache does not count.'",
     "on_limit": "429 with retry-after delay",
-    "per_day": null,
+    "per_day": 20000,
     "per_hour": null,
     "per_minute": 120,
     "per_month": null,
@@ -3022,7 +3022,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://www.quivad.com/api",
     "status": "not_stated",
@@ -3052,7 +3052,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider GitHub wiki read; routes documented, no rate limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -3066,7 +3066,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "MIT licence",
     "source_url": "https://github.com/razorpay/ifsc",
     "status": "allowed",
@@ -3096,7 +3096,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider docs read in full; API is open with no account or token; no rate limit stated anywhere in the documentation.",
     "on_limit": null,
     "per_day": null,
@@ -3110,7 +3110,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "US government open data, free without restriction for commercial or non-commercial purposes",
     "source_url": "https://fiscaldata.treasury.gov/api-documentation/",
     "status": "allowed",
@@ -3141,7 +3141,7 @@
    "rate_limit": null,
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "CC BY 4.0",
     "source_url": "https://data.worldbank.org/summary-terms-of-use",
     "status": "allowed",
@@ -3171,21 +3171,21 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
-    "note": "Homepage read; states no rate limit. Linked IP Query API tool page could not be checked (fetch failed: browser service rate-limited).",
-    "on_limit": null,
+    "last_verified": "2027-01-01",
+    "note": "Free tier: 1,000 calls/month per API key, personal development and testing only; paid plans allow commercial use.",
+    "on_limit": "HTTP 429 when QPS limit exceeded or monthly quota exhausted",
     "per_day": null,
     "per_hour": null,
     "per_minute": null,
-    "per_month": null,
+    "per_month": 1000,
     "per_second": null,
-    "scope": "unknown",
-    "source_url": "https://17nas.com",
-    "status": "not_published"
+    "scope": "per_key",
+    "source_url": "https://17nas.com/ip-api.php",
+    "status": "published"
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://17nas.com/ip-api.php",
     "status": "conditional",
@@ -3215,7 +3215,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "README states 'No limits' (static JSON served over CDN).",
     "on_limit": null,
     "per_day": null,
@@ -3229,7 +3229,7 @@
    },
    "commercial_use": {
     "attribution_required": "no",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "The Unlicense (public domain)",
     "source_url": "https://github.com/kamikazechaser/administrative-divisions-db",
     "status": "allowed",
@@ -3259,7 +3259,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Homepage read; states no rate limit. The provider's API doc page (separate batch entry 'Base Adresse Nationale (France)') states 50 calls/IP/second.",
     "on_limit": null,
     "per_day": null,
@@ -3273,7 +3273,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Licence Ouverte 2.0 (Etalab), commercial reuse permitted with attribution",
     "source_url": "https://www.ign.fr/institut/nos-domaines-dintervention/urbanisme/les-dessous-de-ladresse",
     "status": "allowed",
@@ -3326,7 +3326,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Usage limit of 50 calls/IP/second; docs suggest capping scripts at 40-45 requests/second.",
     "on_limit": "HTTP 429 (Too Many Requests); blocked for 5 seconds, duration in the Retry-After header",
     "per_day": null,
@@ -3340,7 +3340,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Licence Ouverte 2.0 (Etalab), commercial reuse permitted with attribution",
     "source_url": "https://www.ign.fr/institut/nos-domaines-dintervention/urbanisme/les-dessous-de-ladresse",
     "status": "allowed",
@@ -3370,7 +3370,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": null,
     "on_limit": null,
     "per_day": null,
@@ -3384,7 +3384,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://bdapis.com/",
     "status": "not_stated",
@@ -3414,7 +3414,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs require following the Fair Use Policy and mention a temporary IP-level ban, but state no numeric limit. Linked Fair Use Policy page could not be checked (fetch failed: browser service rate-limited).",
     "on_limit": "Requests breaching the fair use policy may trigger a temporary IP-level ban, endpoint returns HTTP 402",
     "per_day": null,
@@ -3428,7 +3428,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://www.bigdatacloud.com/terms-and-conditions",
     "status": "not_stated",
@@ -3458,7 +3458,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": null,
     "on_limit": null,
     "per_day": null,
@@ -3472,7 +3472,7 @@
    },
    "commercial_use": {
     "attribution_required": "no",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Free to use for any purpose",
     "source_url": "https://www.getthedata.com/bng2latlong",
     "status": "allowed",
@@ -3502,7 +3502,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs have a 'Rate limits' section: create endpoints are rate limited, per-minute and per-day, stricter when unauthenticated, but state no numbers. Response headers X-RateLimit-Limit / X-RateLimit-Remaining are documented.",
     "on_limit": "429 response with a Retry-After header (seconds until retry).",
     "per_day": null,
@@ -3516,7 +3516,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "GPL-3.0, README states free to use free of charge",
     "source_url": "https://github.com/M-Media-Group/Cartes.io",
     "status": "allowed",
@@ -3546,7 +3546,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs page read in full; no rate limit mentioned.",
     "on_limit": null,
     "per_day": null,
@@ -3560,7 +3560,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Free service, only requirement is attribution with a link to the project page",
     "source_url": "https://api.citybik.es/v2/",
     "status": "allowed",
@@ -3590,7 +3590,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Toolkit page is a project overview; no API rate limit mentioned.",
     "on_limit": null,
     "per_day": null,
@@ -3604,7 +3604,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "http://www.citysdk.eu/citysdk-toolkit/",
     "status": "not_stated",
@@ -3657,7 +3657,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs page read in full; no rate limit mentioned.",
     "on_limit": null,
     "per_day": null,
@@ -3671,7 +3671,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Flag images based on vector files from Wikimedia Commons",
     "source_url": "https://flagpedia.net/download/api",
     "status": "not_stated",
@@ -3701,7 +3701,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free plan: 1,000 requests a month, limited to 10 requests a minute; API key required (apikey header). freegeoip.app is now ipbase.",
     "on_limit": null,
     "per_day": null,
@@ -3715,7 +3715,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://ipbase.com/pricing/",
     "status": "conditional",
@@ -3745,7 +3745,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Landing page and linked Communes API docs read; neither states a rate limit.",
     "on_limit": null,
     "per_day": null,
@@ -3759,7 +3759,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "All data under Open Data licences (Licence Ouverte 2.0), commercial reuse permitted with attribution",
     "source_url": "https://www.data.gouv.fr/dataservices/api-decoupage-administratif-api-geo",
     "status": "allowed",
@@ -3789,7 +3789,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "docs_url redirects to the data.gouv.fr public API catalogue homepage; no limit stated for GeoApi.",
     "on_limit": null,
     "per_day": null,
@@ -3803,7 +3803,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "All data under Open Data licences (Licence Ouverte 2.0), commercial reuse permitted with attribution",
     "source_url": "https://www.data.gouv.fr/dataservices/api-decoupage-administratif-api-geo",
     "status": "allowed",
@@ -3833,7 +3833,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free unauthenticated use throttled to 1 request per second combined across all unauthenticated users (not per-IP/per-key); an API key allows up to 10 requests per second per key.",
     "on_limit": null,
     "per_day": null,
@@ -3847,7 +3847,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Terms explicitly allow commercial use of geocodes, resale of the data or service as-is is prohibited",
     "source_url": "https://geocode.xyz/legal",
     "status": "allowed",
@@ -3877,7 +3877,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Limit is 10,000 points per IP address per hour (point-based, not request count); maximum allowed query complexity is 1,000 points per query.",
     "on_limit": null,
     "per_day": null,
@@ -3891,7 +3891,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://geographql.netlify.app",
     "status": "not_stated",
@@ -3921,7 +3921,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state 'No rate limits (yet)'.",
     "on_limit": null,
     "per_day": null,
@@ -3935,7 +3935,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://www.geojs.io/tos/",
     "status": "not_stated",
@@ -3965,7 +3965,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Homepage and pricing read; no numeric rate limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -3979,7 +3979,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Uses MaxMind GeoLite2 data, attribution to MaxMind required",
     "source_url": "https://old.geoplugin.com/aup",
     "status": "conditional",
@@ -4009,7 +4009,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "README states 'free of charge and without restrictions'.",
     "on_limit": null,
     "per_day": null,
@@ -4023,7 +4023,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "README states free of charge and without restrictions, data same as restcountries.eu",
     "source_url": "https://github.com/lennertVanSever/graphcountries",
     "status": "allowed",
@@ -4053,7 +4053,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "/api/ip limited to 100 requests a minute per IP; /api/v1/ endpoints capped at 60 requests per minute. Limit advertised in response headers X-RateLimit-Limit: 100, X-RateLimit-Window: 60.",
     "on_limit": null,
     "per_day": null,
@@ -4066,11 +4066,11 @@
     "status": "published"
    },
    "commercial_use": {
-    "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
-    "licence_note": "Free for personal and commercial use, but do not build a paid product on the geolocation fields since they come from ip-api.com non-commercial free endpoint",
+    "attribution_required": "yes",
+    "last_verified": "2027-01-01",
+    "licence_note": "Free for commercial use with a link back to hackmyip.com; lookups of other IPs use DB-IP Lite (CC BY 4.0) and must credit IP Geolocation by DB-IP",
     "source_url": "https://hackmyip.com/api",
-    "status": "conditional",
+    "status": "allowed",
     "upgrade_note": null,
     "upgrade_path": "none"
    },
@@ -4120,7 +4120,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Homepage advertises the free Lite tier as 'Unlimited API Requests' with no quotas; no numeric limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -4134,7 +4134,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "IPinfo Lite under CC BY-SA 4.0, commercial use allowed with attribution",
     "source_url": "https://ipinfo.io/lite",
     "status": "allowed",
@@ -4164,7 +4164,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free endpoint: 45 requests per minute from an IP address; HTTP only, non-commercial use only.",
     "on_limit": "HTTP 429 until the rate limit window resets",
     "per_day": null,
@@ -4178,7 +4178,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "http://ip-api.com/",
     "status": "conditional",
@@ -4275,7 +4275,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Anonymous (no key): 60 per minute, 500 per day, counted against caller IP. With a key: 300 per minute by default; daily quota for keyed calls is per account/contract (read from response headers).",
     "on_limit": "Exceeding the per-minute limit returns 429 rate_limited; exhausting the daily quota returns 429 quota_exceeded (quota_exceeded_anon for anonymous callers); Retry-After header sent with every 429",
     "per_day": 500,
@@ -4289,7 +4289,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://ip99.com/api",
     "status": "not_stated",
@@ -4319,7 +4319,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free trial plan: up to 100 IP lookups per day (approximately 3,000 per month); system may further restrict free trial calls by heuristics.",
     "on_limit": null,
     "per_day": 100,
@@ -4333,7 +4333,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://ipapi.co/terms/",
     "status": "not_stated",
@@ -4363,10 +4363,10 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
-    "note": "Keyless: 1,000 requests/day; free API key: 50,000/day; Community Probe: up to 150,000/day. per_day records the keyless tier.",
+    "last_verified": "2027-01-01",
+    "note": "Keyless: 250 requests/day; free API key: 2,000/day; Community Probe: up to 5,000/day. per_day records the keyless tier.",
     "on_limit": null,
-    "per_day": 1000,
+    "per_day": 250,
     "per_hour": null,
     "per_minute": null,
     "per_month": null,
@@ -4377,12 +4377,12 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://www.ipdatum.com/docs",
     "status": "not_stated",
-    "upgrade_note": null,
-    "upgrade_path": "not_stated"
+    "upgrade_note": "Paid Pro ($29/mo, 250k/mo) and Business ($99/mo, 1M/mo) plans",
+    "upgrade_path": "paid_tier"
    },
    "latency_ms": 3716,
    "last_checked": "2026-12-28T16:25:43Z"
@@ -4430,7 +4430,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free plan: 100 requests/month (stated on provider homepage); API docs state no per-second/minute rate limit. Monthly allowance treated as the per_month limit.",
     "on_limit": null,
     "per_day": null,
@@ -4444,7 +4444,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://ipapi.com/terms",
     "status": "not_stated",
@@ -4474,7 +4474,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state '300 requests per 60 seconds per connecting client IP', recorded as per_minute 300.",
     "on_limit": "429 RATE_LIMITED; error 'Too many lookups. Please retry in one minute.' Retry-After is 60.",
     "per_day": null,
@@ -4488,7 +4488,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://ipkit.dev/docs",
     "status": "not_stated",
@@ -4518,7 +4518,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": null,
     "on_limit": "429 rate_limit / daily_limit; Retry-After: 60.",
     "per_day": 100,
@@ -4532,7 +4532,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://ipsnapshot.com/ip-lookup-api",
     "status": "conditional",
@@ -4562,21 +4562,21 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
-    "note": "Docs state responses include rate limit headers X-RateLimit-Limit: 500 and X-RateLimit-Policy: 500;w=3600 (500 per hour window).",
+    "last_verified": "2027-01-01",
+    "note": "Docs page read in full; it no longer states a numeric rate limit or rate-limit headers.",
     "on_limit": null,
     "per_day": null,
-    "per_hour": 500,
+    "per_hour": null,
     "per_minute": null,
     "per_month": null,
     "per_second": null,
     "scope": "unknown",
     "source_url": "https://iso3166-updates.vercel.app/api",
-    "status": "published"
+    "status": "not_published"
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "MIT License, which requires retaining the copyright notice",
     "source_url": "https://github.com/amckenna41/iso3166-updates-api",
     "status": "allowed",
@@ -4606,7 +4606,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Per-endpoint limits: /api/coords 30 requests per minute, /api/all 300 requests per minute; all other endpoints are not rate limited. per_minute records the stricter 30/min endpoint limit.",
     "on_limit": "429 once the limit is exceeded.",
     "per_day": null,
@@ -4620,7 +4620,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "MIT License, which requires retaining the copyright notice",
     "source_url": "https://github.com/amckenna41/iso3166-2-api",
     "status": "allowed",
@@ -4650,9 +4650,9 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
-    "note": "Hosted instance: about 300 requests per 5 minutes per IP (approximate). Self-hosted instances have no rate limit.",
-    "on_limit": null,
+    "last_verified": "2027-01-01",
+    "note": "Hosted instance: about 300 requests per 5 minutes per IP (approximate). Self-hosted copies default to 300 requests per 300 seconds per IP, configurable via RATE_LIMIT and RATE_LIMIT_PERIOD.",
+    "on_limit": "429 with a Retry-After header",
     "per_day": null,
     "per_hour": null,
     "per_minute": null,
@@ -4671,7 +4671,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "MIT License, which requires retaining the copyright notice",
     "source_url": "https://github.com/IcaliaLabs/sepomex",
     "status": "allowed",
@@ -4701,7 +4701,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state about 50 requests in 10 seconds per IP (approximate).",
     "on_limit": "HTTP 429; wait Retry-After or about 10 seconds",
     "per_day": null,
@@ -4716,7 +4716,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://moradas.dev/docs",
     "status": "allowed",
@@ -4746,7 +4746,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state 1,000 requests per day per IP address with no API key required.",
     "on_limit": null,
     "per_day": 1000,
@@ -4760,7 +4760,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://mypincode.live",
     "status": "not_stated",
@@ -4790,7 +4790,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Public server (nominatim.openstreetmap.org) only. Absolute max 1 request/second per website/application; scripts running longer than a day or at regular intervals restricted to 4 requests/minute. Policy may change without notice.",
     "on_limit": null,
     "per_day": null,
@@ -4804,7 +4804,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Data under ODbL (share-alike); policy explicitly contemplates commercial applications serving paying customers, but reselling geocoding results is forbidden",
     "source_url": "https://operations.osmfoundation.org/policies/nominatim/",
     "status": "allowed",
@@ -4820,21 +4820,21 @@
    "category": "Geocoding",
    "description": "Forward and reverse geocoding on OpenStreetMap data.",
    "docs_url": "https://nominatim.org/release-docs/latest/api/Overview/",
-   "health_score": 80,
-   "health_label": "Good",
+   "health_score": 90,
+   "health_label": "Excellent",
    "health_detail": {
     "docs": 40,
     "latency": 15,
     "sample": 20,
-    "cors": 0,
+    "cors": 10,
     "stability": 5
    },
-   "cors": false,
+   "cors": true,
    "sample_request": "https://nominatim.openstreetmap.org/search?q=Berlin&format=json&limit=1",
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Public server (nominatim.openstreetmap.org) only. Absolute max 1 request/second per website/application; scripts running longer than a day or at regular intervals restricted to 4 requests/minute. Policy may change without notice.",
     "on_limit": null,
     "per_day": null,
@@ -4848,7 +4848,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Data under ODbL (share-alike); policy explicitly contemplates commercial applications serving paying customers, but reselling geocoding results is forbidden",
     "source_url": "https://operations.osmfoundation.org/policies/nominatim/",
     "status": "allowed",
@@ -4856,7 +4856,7 @@
     "upgrade_path": "none"
    },
    "latency_ms": 3555,
-   "last_checked": "2026-12-30T23:23:13Z"
+   "last_checked": "2026-12-31T23:25:51Z"
   },
   {
    "slug": "onwater",
@@ -4878,7 +4878,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state 1,000 free credits on signup, pay-as-you-go; no per-time rate limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -4892,7 +4892,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://onwater.io/",
     "status": "not_stated",
@@ -4922,7 +4922,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Limits read on the provider homepage (same public API); the /api/ docs page fetch was rate-limited by the browser service. Public API limits: max 1 call per second, max 1000 calls per day, max 100 locations per request.",
     "on_limit": null,
     "per_day": 1000,
@@ -4936,7 +4936,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "MIT License; public API serves open elevation datasets",
     "source_url": "https://github.com/ajnisbet/opentopodata",
     "status": "allowed",
@@ -4966,7 +4966,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free non-commercial tier only; rate limits applied by IP address and application. Limits read from the provider Terms page (the API docs page itself states no limits).",
     "on_limit": null,
     "per_day": 10000,
@@ -4980,7 +4980,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Data under CC BY 4.0",
     "source_url": "https://open-meteo.com/en/terms",
     "status": "conditional",
@@ -5010,7 +5010,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free non-commercial tier only; rate limits applied by IP address and application. Limits read from the provider Terms page (the API docs page itself states no limits).",
     "on_limit": null,
     "per_day": 10000,
@@ -5024,7 +5024,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Data under CC BY 4.0",
     "source_url": "https://open-meteo.com/en/terms",
     "status": "conditional",
@@ -5054,7 +5054,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs read; no rate limit stated (the '50' figures on the page are pagination page sizes, not rate limits).",
     "on_limit": null,
     "per_day": null,
@@ -5068,7 +5068,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://www.openplzapi.org/",
     "status": "not_stated",
@@ -5098,7 +5098,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs describe the self-hosted OSRM server; no rate limit for the demo server is stated ('512 requests per connection' is a keep-alive detail, not a rate limit).",
     "on_limit": null,
     "per_day": null,
@@ -5112,7 +5112,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://github.com/Project-OSRM/osrm-backend/wiki/Demo-server",
     "status": "not_allowed",
@@ -5142,7 +5142,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider docs (komoot/photon README): demo server is for 'very occasional searches' only; no numeric limit stated, no availability guarantee.",
     "on_limit": null,
     "per_day": null,
@@ -5156,7 +5156,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Apache License 2.0; demo server for occasional searches only, self-host for heavier use",
     "source_url": "https://github.com/komoot/photon",
     "status": "allowed",
@@ -5186,7 +5186,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs say making 'thousands of requests in a short amount of time' may get you blocked; no numeric limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -5200,7 +5200,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://pinballmap.com/api/v1/docs",
     "status": "not_stated",
@@ -5274,7 +5274,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": null,
     "on_limit": "429 rate_limit / daily_limit; Retry-After: 60.",
     "per_day": 100,
@@ -5288,7 +5288,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Data source GeoNames (CC BY 4.0)",
     "source_url": "https://postalcodecheck.com/postal-code-api",
     "status": "allowed",
@@ -5318,7 +5318,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free public JSON testing: 100 req/day; a paid key has no IP rate-limit throttling.",
     "on_limit": null,
     "per_day": 100,
@@ -5332,7 +5332,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Community sample data under ODbL",
     "source_url": "https://postalcodes.info/api",
     "status": "conditional",
@@ -5362,7 +5362,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state 'No API key, no sign-up, no limits'.",
     "on_limit": null,
     "per_day": null,
@@ -5376,7 +5376,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "MIT License, which requires retaining the copyright notice",
     "source_url": "https://postalcr.dev/en/api/",
     "status": "allowed",
@@ -5406,7 +5406,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state no API key, no registration, no monthly quota; no numeric rate limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -5420,7 +5420,7 @@
    },
    "commercial_use": {
     "attribution_required": "no",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://postali.app/api",
     "status": "not_stated",
@@ -5451,7 +5451,7 @@
    "rate_limit": null,
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "http://api.postcodedata.nl/v1/postcode/?postcode=1211EP&streetnumber=60&ref=domeinnaam.nl&type=json",
     "status": "not_stated",
@@ -5495,7 +5495,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "MIT License, which requires retaining the copyright notice",
     "source_url": "https://postcodes.io",
     "status": "allowed",
@@ -5548,7 +5548,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free plan 1,000 requests/month; separate throughput ceiling of 20 requests per 10 seconds (recorded as stated, not converted to per-second).",
     "on_limit": "Sustained traffic above 20 requests per 10 seconds is rejected with 429 Too Many Requests; monthly overage returns 403 Forbidden after a grace period.",
     "per_day": null,
@@ -5563,11 +5563,11 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
-    "licence_note": "Terms permit using API responses inside your own product; redistribution, resale and AI training for resale are prohibited",
+    "last_verified": "2027-01-01",
+    "licence_note": "Terms permit using API responses inside your own product; redistribution, resale and AI training for resale are prohibited; commercial use requires a paid plan",
     "source_url": "https://RESTcountries.com/terms.html",
-    "status": "allowed",
-    "upgrade_note": "Paid plans (Personal, Professional, Startup, Business) for higher limits, no prices stated on the terms page",
+    "status": "conditional",
+    "upgrade_note": "Free plan is intended for prototyping, evaluation and non-commercial use; paid plans (Personal, Professional, Startup, Business) required for commercial use, no prices stated on the terms page",
     "upgrade_path": "paid_tier"
    },
    "latency_ms": 4150,
@@ -5616,7 +5616,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs are a short endpoint/response description; no rate limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -5630,7 +5630,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "MIT License, which requires retaining the copyright notice",
     "source_url": "https://github.com/slftool/slftool.github.io",
     "status": "allowed",
@@ -5660,7 +5660,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state 60 requests per minute per client.",
     "on_limit": "429 rate_limited; honour the Retry-After header.",
     "per_day": null,
@@ -5674,7 +5674,7 @@
    },
    "commercial_use": {
     "attribution_required": "no",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://www.unblockmaster.com/free-ip-api/",
     "status": "allowed",
@@ -5704,7 +5704,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs and linked GitHub repo read; no rate limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -5718,7 +5718,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "ODbL 1.0 for the database, DbCL 1.0 for contents; data adapted from GeoNames",
     "source_url": "https://www.zippopotam.us/",
     "status": "allowed",
@@ -5748,7 +5748,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs and linked GitHub repo read; no rate limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -5762,7 +5762,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "ODbL 1.0 for the database, DbCL 1.0 for contents; data adapted from GeoNames",
     "source_url": "https://www.zippopotam.us/",
     "status": "allowed",
@@ -5792,7 +5792,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs read; no rate limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -5806,7 +5806,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://ziptasticapi.com/",
     "status": "not_stated",
@@ -5859,7 +5859,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state 'a few calls per minute per client' on id/seek/initiate/accept/join and at most 5 open seeks/offers/bridges per id, but state no exact number.",
     "on_limit": null,
     "per_day": null,
@@ -5873,7 +5873,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://lacuna.mergeinc.workers.dev/terms",
     "status": "not_stated",
@@ -5903,7 +5903,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs page is a static data registry (JS-loaded table); no rate limit mentioned.",
     "on_limit": null,
     "per_day": null,
@@ -5917,7 +5917,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://bytebrujo.github.io/modelfax/",
     "status": "not_stated",
@@ -5947,7 +5947,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs say 'No authentication; please cache responses'; no numeric limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -5961,7 +5961,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "MIT License",
     "source_url": "https://github.com/mauricekleine/nonobench",
     "status": "allowed",
@@ -5991,7 +5991,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs mention a 429 rate limit but state no number.",
     "on_limit": "429 'Rate limit exceeded' / 'Temporary search safety limit exceeded; free access resumes after the reset'",
     "per_day": null,
@@ -6005,7 +6005,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://nothumansearch.ai/openapi.yaml",
     "status": "not_stated",
@@ -6035,21 +6035,21 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
-    "note": "Docs have a 'Rate Limits' section but state no number; only 'cache responses appropriately'.",
+    "last_verified": "2027-01-01",
+    "note": null,
     "on_limit": null,
     "per_day": null,
     "per_hour": null,
-    "per_minute": null,
+    "per_minute": 120,
     "per_month": null,
     "per_second": null,
-    "scope": "unknown",
-    "source_url": "https://tensorfeed.ai/developers",
-    "status": "not_published"
+    "scope": "per_ip",
+    "source_url": "https://tensorfeed.ai/openapi.json",
+    "status": "published"
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Premium responses under an inference-only licence, no model training, building downstream commercial products that consume the API is permitted and encouraged, but raw access may not be resold and competing products may not be built",
     "source_url": "https://www.tensorfeed.ai/terms",
     "status": "conditional",
@@ -6079,7 +6079,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free account: 8/min, 80/day. Anonymous: 50/day per IP. Premium: 60/min, 1,000/day. All data requests first pass a shared 60-request-per-minute IP abuse cap (MCP handshake/discovery: separate 300/min IP cap).",
     "on_limit": "429 with Retry-After and X-RateLimit-Remaining headers",
     "per_day": 80,
@@ -6093,7 +6093,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Limited personal licence, commercial exploitation of a substantial part of the service requires permission.",
     "source_url": "https://ballranks.com/terms",
     "status": "conditional",
@@ -6123,7 +6123,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free tier: 5 req/min. ALL-STAR: 60 req/min, GOAT and ALL-ACCESS: 600 req/min. All API keys share the account's rate limits.",
     "on_limit": "429 Rate limit exceeded",
     "per_day": null,
@@ -6137,8 +6137,8 @@
    },
    "commercial_use": {
     "attribution_required": "no",
-    "last_verified": "2026-12-07",
-    "licence_note": "Terms permit any lawful personal or commercial purpose, including paid apps and resale of original or modified data, but forbid offering the data as a substitute sports-data API.",
+    "last_verified": "2027-01-01",
+    "licence_note": "Terms permit any lawful personal or commercial purpose, including paid apps, resale of original or modified data, and competing sports data APIs, with no credit or separate commercial licence required.",
     "source_url": "https://www.balldontlie.io/terms.html",
     "status": "allowed",
     "upgrade_note": "Paid plans available (All-Star, GOAT, All-Access)",
@@ -6167,7 +6167,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state 'No authentication and no hard rate limit. Please cache rather than polling in a tight loop.' Responses cacheable for 15 minutes.",
     "on_limit": null,
     "per_day": null,
@@ -6181,7 +6181,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "CC BY 4.0",
     "source_url": "https://betbetter.world/api/",
     "status": "allowed",
@@ -6211,7 +6211,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs are a GitHub repo for a site consuming the unofficial Cartola FC API; no rate limit stated. Repo is archived.",
     "on_limit": null,
     "per_day": null,
@@ -6225,7 +6225,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "MIT Licence",
     "source_url": "https://github.com/wgenial/cartrolandofc",
     "status": "allowed",
@@ -6255,7 +6255,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Data-files page (static JSON/CSV downloads); no rate limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -6269,7 +6269,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "CC BY 4.0",
     "source_url": "https://clutchledger.com/data/",
     "status": "allowed",
@@ -6299,7 +6299,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free tools: 20/min and 300/day per IP address. Paid tiers get higher limits: Pay per call 60/min, Developer 120/min, Partner 300/min.",
     "on_limit": "429 rate_limited with Retry-After header; error body states the limit (e.g. 'The free tier allows 20 requests a minute and 300 a day per client')",
     "per_day": 300,
@@ -6313,7 +6313,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "API sold to developers and businesses, licence covers internal use and display inside your application with the compliance object relayed, no resale, no competing products, no operator use without a written agreement, 24h display cache limit.",
     "source_url": "https://deepchampai.com/terms/api",
     "status": "conditional",
@@ -6343,7 +6343,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs mention 429 'if automated traffic is excessive' and ask users to cache, but state no numeric limit.",
     "on_limit": null,
     "per_day": null,
@@ -6357,7 +6357,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Open Data Licence: public API and JSON outputs free to use in websites, apps, maps, directories, tools and dashboards, visible attribution required, no republication of the full dataset as a competing service.",
     "source_url": "https://discgolfapi.com/licence/",
     "status": "not_stated",
@@ -6410,7 +6410,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Homepage states 'No keys, no quotas and no tracking.'",
     "on_limit": null,
     "per_day": null,
@@ -6424,7 +6424,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "MIT Licence",
     "source_url": "https://f1api.dev",
     "status": "allowed",
@@ -6454,7 +6454,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs repo (f1-data-docs) read; endpoint list only, no rate limit mentioned. All endpoints require no authorization.",
     "on_limit": null,
     "per_day": null,
@@ -6468,7 +6468,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "GPL-3.0 (copyleft, commercial use permitted, source must be shared when distributing modified versions)",
     "source_url": "https://github.com/Jacobbrewer1/f1-data",
     "status": "allowed",
@@ -6498,7 +6498,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "REST limits by plan: Free 100/day, Basic 1,000/day, Full 30/sec. WebSocket up to 3 connections per key.",
     "on_limit": null,
     "per_day": 100,
@@ -6512,10 +6512,10 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
-    "licence_note": null,
+    "last_verified": "2027-01-01",
+    "licence_note": "Personal use only: terms permit use for your own personal, non-commercial purposes and forbid commercial use and resale or redistribution of the data.",
     "source_url": "https://fanlinewire.com/terms",
-    "status": "not_stated",
+    "status": "not_allowed",
     "upgrade_note": "Basic $29/mo, Full $149/mo",
     "upgrade_path": "paid_tier"
    },
@@ -6542,7 +6542,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state 'No public per-second rate limit is specified here'; access is governed by a monthly paid-credit quota (Free: 0 paid credits, free-feed free; Starter 5,000, 20,000, Advanced 100,000 credits/month). Credits are not recorded as a per_month request limit.",
     "on_limit": "429 on monthly-quota exhaustion; docs advise respecting Retry-After.",
     "per_day": null,
@@ -6556,7 +6556,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Terms permit embedding widgets and players and using documented APIs in commercial websites and apps subject to the active plan, free access keeps ScoreBat branding and ads, no resale or redistribution as a standalone feed, no ML training, no restreaming.",
     "source_url": "https://www.scorebat.com/terms/",
     "status": "allowed",
@@ -6586,7 +6586,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "README docs read in full; no rate limit mentioned.",
     "on_limit": null,
     "per_day": null,
@@ -6600,7 +6600,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://github.com/azharimm/football-standings-api",
     "status": "not_stated",
@@ -6630,7 +6630,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs repo read; endpoint list only, no rate limit mentioned. All endpoints require no authorization.",
     "on_limit": null,
     "per_day": null,
@@ -6644,7 +6644,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "GPL-3.0 (copyleft, commercial use permitted, source must be shared when distributing modified versions)",
     "source_url": "https://github.com/Jacobbrewer1/golf-data-docs",
     "status": "allowed",
@@ -6674,9 +6674,9 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": 4,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Unauthenticated access: burst 4 requests per second, sustained 500 requests per hour. Docs say the limit applies to the same IP / API Token, so scope is ambiguous. Token access is in progress with higher limits; limits will decrease in future.",
-    "on_limit": "HTTP 429 Too Many Requests ('Request was throttled')",
+    "on_limit": "HTTP 429 Too Many Requests ('Request was throttled'); wait at least the Retry-After seconds when the header is present",
     "per_day": null,
     "per_hour": 500,
     "per_minute": null,
@@ -6688,7 +6688,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Data under CC BY-NC-SA 4.0, free for non-commercial use only, commercial use requires contacting admin@jolpi.ca for a commercial licence, reselling data without written consent and a commercial licence is prohibited.",
     "source_url": "https://github.com/jolpica/jolpica-f1/blob/main/TERMS.md",
     "status": "conditional",
@@ -6718,7 +6718,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "600 requests per minute per IP. Docs advise caching for at least a few minutes; tables change at most every 30 minutes.",
     "on_limit": null,
     "per_day": null,
@@ -6732,7 +6732,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Free, attribution with a link to the GOLMUN TV standings page required, no resale or re-serving as your own API.",
     "source_url": "https://thesportswave.net/developers",
     "status": "allowed",
@@ -6762,7 +6762,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state 'There's no key and no quota' and advise reading each file at most once an hour; no numeric rate limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -6776,7 +6776,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "CC BY 4.0",
     "source_url": "https://liftradar.eu/api",
     "status": "allowed",
@@ -6806,7 +6806,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "GitHub wiki documents MLB's unofficial stats API endpoints; no rate limit stated anywhere on the page.",
     "on_limit": null,
     "per_day": null,
@@ -6820,7 +6820,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Wrapper code is GPL-3.0, data use is subject to MLB's copyright notice (not read).",
     "source_url": "https://github.com/toddrob99/MLB-StatsAPI/wiki/Endpoints",
     "status": "not_stated",
@@ -6850,21 +6850,21 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
-    "note": "120 requests a minute per IP applies to /betbuilder/price only; a free key currently has no request limit on other endpoints. Plan limits (Free 5,000 requests/month, up to 30/min per key) are stated as 'apply soon', not yet in effect.",
+    "last_verified": "2027-01-01",
+    "note": "Free with a key: 5,000 requests/month and up to 30/min per key. Lite: 1,000/day. Starter and above: no request limit except /betbuilder/price at 120/min per IP.",
     "on_limit": "429 with a Retry-After header in seconds",
     "per_day": null,
     "per_hour": null,
-    "per_minute": 120,
-    "per_month": null,
+    "per_minute": 30,
+    "per_month": 5000,
     "per_second": null,
-    "scope": "per_ip",
+    "scope": "per_key",
     "source_url": "https://moviodds.com/doc",
     "status": "published"
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://moviodds.com/doc",
     "status": "not_stated",
@@ -6940,7 +6940,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Unofficial GitHub reference for the NHL APIs; no rate limit stated anywhere in the README.",
     "on_limit": null,
     "per_day": null,
@@ -6954,7 +6954,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "MIT Licence",
     "source_url": "https://github.com/Zmalski/NHL-API-Reference",
     "status": "allowed",
@@ -6984,7 +6984,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Provider docs (nopunt.com/docs) state no numeric rate limit. Third-party listings claim 60 requests/minute; not counted per rules.",
     "on_limit": null,
     "per_day": null,
@@ -6998,7 +6998,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://www.nopunt.com/docs",
     "status": "not_stated",
@@ -7028,7 +7028,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free tier: 3 req/s and 30 req/min. Project supporters receive double that capacity, plus up to 10 concurrent MQTT/WebSocket connections.",
     "on_limit": null,
     "per_day": null,
@@ -7042,7 +7042,7 @@
    },
    "commercial_use": {
     "attribution_required": "no",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Intended for education, personal learning, research and non-commercial fan engagement, other uses require contacting OpenF1 to discuss licensing.",
     "source_url": "https://openf1.org/",
     "status": "conditional",
@@ -7072,7 +7072,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "60 requests per minute per IP. Docs also say 'ohne Kontingent' (no quota) apart from this per-minute limit, and advise using /getlastchangedate as a cheap poll.",
     "on_limit": null,
     "per_day": null,
@@ -7086,7 +7086,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "ODbL 1.0, commercial use explicitly allowed including in paid products, attribution required, share-alike applies only when redistributing a modified database.",
     "source_url": "https://www.openligadb.de/lizenz",
     "status": "allowed",
@@ -7139,7 +7139,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs read in full (609 lines); no rate limit mentioned anywhere.",
     "on_limit": null,
     "per_day": null,
@@ -7153,7 +7153,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Free use is limited to personal, hobbyist, academic and open-source projects, commercial use is not included in the grant.",
     "source_url": "https://touchlinewire.com/docs",
     "status": "not_allowed",
@@ -7183,7 +7183,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Anonymous tier: 100 requests/minute. Free key: 600/min; bulk tier: 6,000/min. Keyed requests are counted against the key, not the address. Source is the provider's GitHub README linked from the API index; the /docs page itself returned no extractable content.",
     "on_limit": "429 with a Retry-After header; responses carry X-RateLimit-Limit, X-RateLimit-Remaining and X-RateLimit-Tier headers",
     "per_day": null,
@@ -7197,7 +7197,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Apache-2.0",
     "source_url": "https://github.com/AnayDhawan/tourneyradar-api",
     "status": "allowed",
@@ -7228,7 +7228,7 @@
    "rate_limit": null,
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Code AGPL-3.0-or-later, exercise and ingredient data under Creative Commons per entry, commercial use allowed with per-entry attribution and share-alike on adaptations, AGPL source disclosure applies if you self-host and deploy as a network service.",
     "source_url": "https://github.com/wger-project/wger",
     "status": "conditional",
@@ -7258,7 +7258,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs contain no rate limit; the only 'limit' matches are maximum date ranges (14 and 30 days) for queries.",
     "on_limit": null,
     "per_day": null,
@@ -7272,7 +7272,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "CC BY 4.0, terms forbid selling, leasing or sublicensing the API or access to it, and building an app that substantially replaces NESO's websites, apps or the API",
     "source_url": "https://github.com/carbon-intensity/terms",
     "status": "conditional",
@@ -7302,7 +7302,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": null,
     "on_limit": null,
     "per_day": null,
@@ -7316,7 +7316,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "CC BY 4.0, source must be acknowledged",
     "source_url": "https://www.dwd.de/copyright",
     "status": "allowed",
@@ -7346,7 +7346,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Page is a general open-data introduction with no rate limit information.",
     "on_limit": null,
     "per_day": null,
@@ -7360,7 +7360,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "CC BY 4.0",
     "source_url": "https://en-beta.ilmatieteenlaitos.fi/open-data-licence",
     "status": "allowed",
@@ -7391,7 +7391,7 @@
    "rate_limit": null,
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Underlying data is public-domain federal data (NOAA/NWS)",
     "source_url": "https://whathitmyhouse.com/terms/",
     "status": "not_stated",
@@ -7422,7 +7422,7 @@
    "rate_limit": null,
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Open data provided free of charge for commercial or non-commercial purposes via the Hong Kong Government Open Data Portal",
     "source_url": "https://www.hko.gov.hk/en/education/weather/data-and-technology/00740-Open-Data-of-Hong-Kong-Observatory.html",
     "status": "allowed",
@@ -7452,7 +7452,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs page is a plain directory listing of data files with no rate limit information.",
     "on_limit": null,
     "per_day": null,
@@ -7466,7 +7466,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "IPMA site contents may be used for personal or public use only, provided that for no purposes of profit, source must always be mentioned",
     "source_url": "https://www.ipma.pt/en/siteinfo/index.html?page=index.xml",
     "status": "not_allowed",
@@ -7496,7 +7496,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Limit stated in the provider Terms of Service ('Keep total traffic below 20 requests per second'; 'Anything over 20 requests/second per application requires special agreement'). The product docs page itself mentions throttling but no number.",
     "on_limit": "Sites exceeding the limit are likely to be throttled, possibly blocked; throttled requests receive HTTP 429",
     "per_day": null,
@@ -7510,7 +7510,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "CC BY 4.0",
     "source_url": "https://api.met.no/doc/TermsOfService",
     "status": "allowed",
@@ -7540,7 +7540,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Limit stated in the provider Terms of Service linked from this docs page ('Keep total traffic below 20 requests per second'; 'Anything over 20 requests/second per application requires special agreement').",
     "on_limit": "Sites exceeding the limit are likely to be throttled, possibly blocked; throttled requests receive HTTP 429",
     "per_day": null,
@@ -7554,7 +7554,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "CC BY 4.0",
     "source_url": "https://api.met.no/doc/TermsOfService",
     "status": "allowed",
@@ -7584,7 +7584,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs list HTTP 429 Too Many Requests as a possible response but state no numeric limit. The 1,000/hr limit of api.nasa.gov was NOT used: NASA POWER (power.larc.nasa.gov) is a separate keyless service.",
     "on_limit": null,
     "per_day": null,
@@ -7598,7 +7598,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "CC0, no restrictions on use of NASA-led mission data, NASA asks to be acknowledged as the source",
     "source_url": "https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-use-guidance",
     "status": "allowed",
@@ -7628,7 +7628,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state explicitly: 'The rate limit is not public information, but allows a generous amount for typical use.'",
     "on_limit": null,
     "per_day": null,
@@ -7642,7 +7642,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Open data, free to use for any purpose, no fees charged",
     "source_url": "https://www.weather.gov/documentation/services-web-api",
     "status": "allowed",
@@ -7672,7 +7672,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state data-length limits per request (e.g. 4 days of 1-minute data) but no request-rate limit.",
     "on_limit": null,
     "per_day": null,
@@ -7686,7 +7686,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "US government public domain, may be used without charge for any lawful purpose",
     "source_url": "https://www.weather.gov/disclaimer",
     "status": "allowed",
@@ -7716,7 +7716,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free non-commercial tier limits from the provider Terms of Use; paid plans are unlimited on minute/hour/day. The sub-API docs page itself states no numbers; the shared provider terms apply to all Open-Meteo APIs.",
     "on_limit": "Open-Meteo reserves the right to block applications and IP addresses that misuse the service without prior notice",
     "per_day": 10000,
@@ -7730,7 +7730,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Data under CC BY 4.0",
     "source_url": "https://open-meteo.com/en/terms",
     "status": "conditional",
@@ -7760,7 +7760,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free non-commercial tier limits from the provider Terms of Use; paid plans are unlimited on minute/hour/day. The sub-API docs page itself states no numbers; the shared provider terms apply to all Open-Meteo APIs.",
     "on_limit": "Open-Meteo reserves the right to block applications and IP addresses that misuse the service without prior notice",
     "per_day": 10000,
@@ -7774,7 +7774,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Data under CC BY 4.0",
     "source_url": "https://open-meteo.com/en/terms",
     "status": "conditional",
@@ -7804,7 +7804,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free non-commercial tier limits from the provider Terms of Use; paid plans are unlimited on minute/hour/day. The sub-API docs page itself states no numbers; the shared provider terms apply to all Open-Meteo APIs.",
     "on_limit": "Open-Meteo reserves the right to block applications and IP addresses that misuse the service without prior notice",
     "per_day": 10000,
@@ -7818,7 +7818,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Data under CC BY 4.0",
     "source_url": "https://open-meteo.com/en/terms",
     "status": "conditional",
@@ -7848,7 +7848,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free non-commercial tier limits from the provider Terms of Use; paid plans are unlimited on minute/hour/day. The forecast docs page itself states no numbers; the shared provider terms apply to all Open-Meteo APIs.",
     "on_limit": "Open-Meteo reserves the right to block applications and IP addresses that misuse the service without prior notice",
     "per_day": 10000,
@@ -7862,7 +7862,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Data under CC BY 4.0",
     "source_url": "https://open-meteo.com/en/terms",
     "status": "conditional",
@@ -7892,7 +7892,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free non-commercial tier limits from the provider Terms of Use; paid plans are unlimited on minute/hour/day. The sub-API docs page itself states no numbers; the shared provider terms apply to all Open-Meteo APIs.",
     "on_limit": "Open-Meteo reserves the right to block applications and IP addresses that misuse the service without prior notice",
     "per_day": 10000,
@@ -7906,7 +7906,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Data under CC BY 4.0",
     "source_url": "https://open-meteo.com/en/terms",
     "status": "conditional",
@@ -7936,7 +7936,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Free non-commercial tier limits from the provider Terms of Use; paid plans are unlimited on minute/hour/day. The sub-API docs page itself states no numbers; the shared provider terms apply to all Open-Meteo APIs.",
     "on_limit": "Open-Meteo reserves the right to block applications and IP addresses that misuse the service without prior notice",
     "per_day": 10000,
@@ -7950,7 +7950,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Data under CC BY 4.0",
     "source_url": "https://open-meteo.com/en/terms",
     "status": "conditional",
@@ -7980,7 +7980,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "API root page lists routes only, no rate limit. The detailed docs at docs.opensensemap.org render as a JS-only 'Loading...' shell with no readable content. Third-party pages also report no published limit.",
     "on_limit": null,
     "per_day": null,
@@ -7994,7 +7994,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://api.opensensemap.org/",
     "status": "not_stated",
@@ -8024,7 +8024,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "FAQ states: 'There are no hard rate limits posted, but please cache aggressively and avoid hammering endpoints - abuse may result in your IP being blocked.'",
     "on_limit": null,
     "per_day": null,
@@ -8038,7 +8038,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://www.rainviewer.com/api.html",
     "status": "conditional",
@@ -8068,7 +8068,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs say too many requests too quickly returns HTTP 429 with a Retry-After header, but state no numeric limit.",
     "on_limit": null,
     "per_day": null,
@@ -8082,7 +8082,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://sunrise-sunset.org/api",
     "status": "not_stated",
@@ -8143,7 +8143,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state explicitly: 'The rate limit is not public information, but allows a generous amount for typical use.'",
     "on_limit": null,
     "per_day": null,
@@ -8157,7 +8157,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Open data, free to use for any purpose, no fees charged",
     "source_url": "https://www.weather.gov/documentation/services-web-api",
     "status": "allowed",
@@ -8187,7 +8187,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs state explicitly: 'The rate limit is not public information, but allows a generous amount for typical use.'",
     "on_limit": null,
     "per_day": null,
@@ -8201,7 +8201,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Open data, free to use for any purpose, no fees charged",
     "source_url": "https://www.weather.gov/documentation/services-web-api",
     "status": "allowed",
@@ -8231,7 +8231,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "API index page lists endpoints and terms only; no rate limit stated. A web search found no Veabird-specific limits page.",
     "on_limit": null,
     "per_day": null,
@@ -8245,7 +8245,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": null,
     "source_url": "https://veabird.com/api/v1",
     "status": "not_stated",
@@ -8298,7 +8298,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "README (goweather.xyz) read in full; no rate limit mentioned.",
     "on_limit": null,
     "per_day": null,
@@ -8312,7 +8312,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "MIT licence on the repository",
     "source_url": "https://github.com/robertoduessmann/weather-api",
     "status": "allowed",
@@ -8342,7 +8342,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Docs also note RateLimit-Limit/Remaining/Reset headers on every response.",
     "on_limit": "Exceeding the limit returns a 429 status and a Retry-After header",
     "per_day": null,
@@ -8356,7 +8356,7 @@
    },
    "commercial_use": {
     "attribution_required": "yes",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "CC BY 4.0, explicitly for any purpose including commercial use",
     "source_url": "https://weathertotals.com/api",
     "status": "allowed",
@@ -8409,7 +8409,7 @@
    "sample_status": 200,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "README read and searched for 'rate limit'/'limit'; no rate limit stated.",
     "on_limit": null,
     "per_day": null,
@@ -8423,7 +8423,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "Apache License 2.0 on the repository",
     "source_url": "https://github.com/chubin/wttr.in",
     "status": "allowed",
@@ -28035,8 +28035,8 @@
     "scope": "unknown",
     "on_limit": null,
     "note": "30 queries per minute per IP, 800,000 cells per extract (SSB API user guide, https://www.ssb.no/en/api/pxwebapiv2)",
-    "source_url": "https://www.ssb.no/en/api",
-    "last_verified": "2026-12-28"
+    "source_url": "https://www.ssb.no/en/api/pxwebapiv2",
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 6916,
@@ -28072,7 +28072,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5593,
@@ -28144,7 +28144,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://www.cbs.nl/en-gb/our-services/open-data/statline-as-open-data",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5522,
@@ -28216,7 +28216,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://opendata.paris.fr/pages/home/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5735,
@@ -28252,7 +28252,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://data.public.lu/en/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5524,
@@ -28288,7 +28288,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://data.gov.ua/en",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 10854,
@@ -28324,7 +28324,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://pxweb.stat.si/SiStat/en",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5959,
@@ -28360,7 +28360,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://andmed.stat.ee/en/stat",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5373,
@@ -28421,18 +28421,18 @@
    "sample_request": "https://api.meteo.lt/v1/places/vilnius/forecasts/long-term",
    "sample_status": 200,
    "rate_limit": {
-    "status": "not_published",
+    "status": "published",
     "per_second": null,
-    "per_minute": null,
+    "per_minute": 180,
     "per_hour": null,
-    "per_day": null,
+    "per_day": 20000,
     "per_month": null,
     "burst": null,
-    "scope": "unknown",
-    "on_limit": null,
-    "note": null,
+    "scope": "per_ip",
+    "on_limit": "IP address may be blocked without warning if the daily limit is exceeded",
+    "note": "Docs ask users not to generate more than 20,000 requests per day from one IP address.",
     "source_url": "https://api.meteo.lt/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5455,
@@ -28468,7 +28468,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://danepubliczne.imgw.pl/pl/apiinfo",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5381,
@@ -28503,8 +28503,8 @@
     "scope": "unknown",
     "on_limit": null,
     "note": "120 requests per 10 seconds and 200 requests per minute across ONS site and API assets (https://developer.ons.gov.uk/bots/)",
-    "source_url": "https://developer.ons.gov.uk/",
-    "last_verified": "2026-12-28"
+    "source_url": "https://developer.ons.gov.uk/bots/",
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5476,
@@ -28540,7 +28540,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://environment.data.gov.uk/flood-monitoring/doc/reference",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 4701,
@@ -28565,7 +28565,7 @@
    "sample_request": "https://api.data.gov.my/data-catalogue/?id=fuelprice&limit=3",
    "sample_status": 200,
    "rate_limit": {
-    "status": "published",
+    "status": "not_published",
     "per_second": null,
     "per_minute": null,
     "per_hour": null,
@@ -28574,9 +28574,9 @@
     "burst": null,
     "scope": "unknown",
     "on_limit": null,
-    "note": "4 requests per minute per API (data.gov.my developer documentation, via https://fxmacrodata.com/articles/fxmacrodata-vs-opendosm-api)",
+    "note": null,
     "source_url": "https://developer.data.gov.my/static-api/opendosm",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5256,
@@ -28612,7 +28612,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://opendata.com.pk/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5145,
@@ -28684,7 +28684,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://data.gov.il/api/3/action/help_show?name=package_search",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5333,
@@ -28720,7 +28720,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://data.1212.mn/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 11084,
@@ -28745,7 +28745,7 @@
    "sample_request": "https://apis.datos.gob.ar/georef/api/provincias?campos=id,nombre,centroide",
    "sample_status": 200,
    "rate_limit": {
-    "status": "published",
+    "status": "not_published",
     "per_second": null,
     "per_minute": null,
     "per_hour": null,
@@ -28754,9 +28754,9 @@
     "burst": null,
     "scope": "unknown",
     "on_limit": null,
-    "note": "Tiered limits reported per response, roughly 200 requests per second and 3,000,000 per day per IP (via https://bytetools.bytevancer.com/public-apis/geolocation/georef-argentina-api)",
+    "note": "Provider docs read; no numeric rate limit stated. Previous note cited a third-party source, which does not count as published.",
     "source_url": "https://datosgobar.github.io/georef-ar-api/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5034,
@@ -28792,7 +28792,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://datos.gob.cl/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5018,
@@ -28828,7 +28828,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://catalogodatos.gub.uy/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 8990,
@@ -28864,7 +28864,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://datos.gob.do/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5628,
@@ -28936,7 +28936,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://stephen-king-api.onrender.com/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5091,
@@ -28972,7 +28972,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://alternative.me/crypto/fear-and-greed-index/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5159,
@@ -28997,7 +28997,7 @@
    "sample_request": "https://pypistats.org/api/packages/fastapi/recent",
    "sample_status": 200,
    "rate_limit": {
-    "status": "published",
+    "status": "not_published",
     "per_second": null,
     "per_minute": null,
     "per_hour": null,
@@ -29006,9 +29006,9 @@
     "burst": null,
     "scope": "unknown",
     "on_limit": null,
-    "note": "\"me API endpoint more than once per day. Rate Limiting IP-based rate limiting is imposed application-wide. API Client The pypistats package is a python client and CLI tool for easily accessing, aggrega\" (https://pypistats.org/api/)",
+    "note": "Docs say IP-based rate limiting is imposed application-wide but state no exact number.",
     "source_url": "https://pypistats.org/api/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5001,
@@ -29033,18 +29033,18 @@
    "sample_request": "https://opencitations.net/index/api/v2/citations/doi:10.1038/nature12373",
    "sample_status": 200,
    "rate_limit": {
-    "status": "not_published",
+    "status": "published",
     "per_second": null,
-    "per_minute": null,
+    "per_minute": 180,
     "per_hour": null,
     "per_day": null,
     "per_month": null,
     "burst": null,
-    "scope": "unknown",
+    "scope": "per_ip",
     "on_limit": null,
     "note": null,
     "source_url": "https://opencitations.net/index/api/v2",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 10459,
@@ -29116,7 +29116,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 6001,
@@ -29141,18 +29141,18 @@
    "sample_request": "https://api.wynncraft.com/v3/player/Wynncraft",
    "sample_status": 200,
    "rate_limit": {
-    "status": "not_published",
+    "status": "published",
     "per_second": null,
-    "per_minute": null,
+    "per_minute": 50,
     "per_hour": null,
     "per_day": null,
     "per_month": null,
     "burst": null,
     "scope": "unknown",
     "on_limit": null,
-    "note": null,
+    "note": "Guest limit shown. Authenticated limit is 120 requests per minute. Limits are tracked per bucket and each bucket is independent.",
     "source_url": "https://docs.wynncraft.com/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 10622,
@@ -29213,18 +29213,18 @@
    "sample_request": "https://www.moogleapi.com/api/characters",
    "sample_status": 200,
    "rate_limit": {
-    "status": "not_published",
+    "status": "published",
     "per_second": null,
-    "per_minute": null,
+    "per_minute": 60,
     "per_hour": null,
     "per_day": null,
     "per_month": null,
     "burst": null,
-    "scope": "unknown",
+    "scope": "per_ip",
     "on_limit": null,
-    "note": null,
+    "note": "Anonymous limit shown. Premium limit is 600 requests per minute with an X-Api-Key header.",
     "source_url": "https://www.moogleapi.com/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 10079,
@@ -29251,16 +29251,17 @@
    "rate_limit": {
     "status": "published",
     "per_second": null,
-    "per_minute": null,
+    "per_minute": 60,
     "per_hour": null,
     "per_day": null,
     "per_month": null,
     "burst": null,
     "scope": "unknown",
     "on_limit": null,
-    "note": "\"60 Requests per minute ... 10 requests per 10 seconds\" (https://freeipapi.com/)",
+    "note": "Free tier: 60 requests per minute, 10 requests per 10 seconds.",
     "source_url": "https://freeipapi.com/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01",
+    "per_10s": 10
    },
    "commercial_use": null,
    "latency_ms": 5530,
@@ -29296,7 +29297,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://ipquery.io/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5010,
@@ -29332,7 +29333,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://wiki.openstreetmap.org/wiki/API_v0.6",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 6794,
@@ -29357,18 +29358,18 @@
    "sample_request": "https://api-colombia.com/api/v1/Country/Colombia",
    "sample_status": 200,
    "rate_limit": {
-    "status": "not_published",
+    "status": "published",
     "per_second": null,
-    "per_minute": null,
+    "per_minute": 60,
     "per_hour": null,
     "per_day": null,
     "per_month": null,
     "burst": null,
-    "scope": "unknown",
+    "scope": "per_ip",
     "on_limit": null,
-    "note": null,
+    "note": "Applies to some endpoints.",
     "source_url": "https://api-colombia.com/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5183,
@@ -29429,18 +29430,18 @@
    "sample_request": "https://hn.algolia.com/api/v1/search?query=ai&hitsPerPage=2",
    "sample_status": 200,
    "rate_limit": {
-    "status": "not_published",
+    "status": "published",
     "per_second": null,
     "per_minute": null,
-    "per_hour": null,
+    "per_hour": 10000,
     "per_day": null,
     "per_month": null,
     "burst": null,
-    "scope": "unknown",
+    "scope": "per_ip",
     "on_limit": null,
     "note": null,
     "source_url": "https://hn.algolia.com/api",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 4793,
@@ -29474,9 +29475,9 @@
     "burst": null,
     "scope": "unknown",
     "on_limit": null,
-    "note": null,
+    "note": "Docs describe the API as free and without limits, with no numeric limit stated.",
     "source_url": "https://argentinadatos.com/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5073,
@@ -29546,9 +29547,9 @@
     "burst": null,
     "scope": "unknown",
     "on_limit": null,
-    "note": null,
+    "note": "No automatic rate limiting; docs recommend no more than one request per second and may throttle or block abuse.",
     "source_url": "https://docs.figshare.com/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 10760,
@@ -29582,9 +29583,9 @@
     "burst": null,
     "scope": "unknown",
     "on_limit": null,
-    "note": null,
+    "note": "Calls are limited per IP with HTTP 429 on excess and RateLimit headers, but no numeric limit is stated.",
     "source_url": "https://infranode.dev/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5351,
@@ -29620,7 +29621,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://moonlora.com/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 4810,
@@ -29656,7 +29657,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://defend.network/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5006,
@@ -29681,18 +29682,24 @@
    "sample_request": "https://mastodon.social/api/v1/instance",
    "sample_status": 200,
    "rate_limit": {
-    "status": "not_published",
+    "status": "published",
     "per_second": null,
     "per_minute": null,
     "per_hour": null,
     "per_day": null,
     "per_month": null,
     "burst": null,
-    "scope": "unknown",
+    "scope": "per_ip",
     "on_limit": null,
-    "note": null,
-    "source_url": "https://docs.joinmastodon.org/api/",
-    "last_verified": "2026-12-28"
+    "note": "Default hardcoded limits: 300 requests within 5 minutes per account and per IP; media upload and status deletion 30 within 30 minutes per account; account creation 5 within 30 minutes per IP. Rate limit headers report the limit closest to being exceeded.",
+    "source_url": "https://docs.joinmastodon.org/api/rate-limits/",
+    "last_verified": "2027-01-01",
+    "other": [
+     {
+      "requests": 300,
+      "window": "per 5 minutes (per account and per IP)"
+     }
+    ]
    },
    "commercial_use": null,
    "latency_ms": 4787,
@@ -29728,7 +29735,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://api.sampleapis.com/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5031,
@@ -29764,7 +29771,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://httpbingo.org/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 4780,
@@ -29800,7 +29807,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://languagetool.org/dev",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5450,
@@ -29836,7 +29843,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://citibikenyc.com/system-data",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 4894,
@@ -29899,7 +29906,7 @@
    "rate_limit": {
     "status": "published",
     "per_second": null,
-    "per_minute": null,
+    "per_minute": 10,
     "per_hour": null,
     "per_day": null,
     "per_month": null,
@@ -29908,7 +29915,7 @@
     "on_limit": null,
     "note": "Public limit approximately 10 calls/minute (API docs) https://www.geckoterminal.com/dex-api",
     "source_url": "https://www.geckoterminal.com/dex-api",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5031,
@@ -29933,18 +29940,25 @@
    "sample_request": "https://www.bitstamp.net/api/v2/ticker/btcusd/",
    "sample_status": 200,
    "rate_limit": {
-    "status": "not_published",
-    "per_second": null,
+    "status": "published",
+    "per_second": 400,
     "per_minute": null,
     "per_hour": null,
     "per_day": null,
     "per_month": null,
     "burst": null,
     "scope": "unknown",
-    "on_limit": null,
-    "note": null,
+    "on_limit": "Request rejected due to exceeded rate limit (response code 400.002)",
+    "note": "All clients can make 400 requests per second, with a default limit threshold of 10,000 requests per 10 minutes; limits can be increased by bespoke agreement.",
     "source_url": "https://www.bitstamp.net/api/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01",
+    "per_10s": null,
+    "other": [
+     {
+      "requests": 10000,
+      "window": "per 10 minutes"
+     }
+    ]
    },
    "commercial_use": null,
    "latency_ms": 5787,
@@ -29969,7 +29983,7 @@
    "sample_request": "https://www.okx.com/api/v5/market/ticker?instId=BTC-USDT",
    "sample_status": 200,
    "rate_limit": {
-    "status": "not_published",
+    "status": "published",
     "per_second": null,
     "per_minute": null,
     "per_hour": null,
@@ -29977,10 +29991,17 @@
     "per_month": null,
     "burst": null,
     "scope": "unknown",
-    "on_limit": null,
-    "note": null,
+    "on_limit": "Error code 50011 (Rate limit reached)",
+    "note": "Rate limit differs per endpoint and is stated in each endpoint detail; public unauthenticated REST limits are based on IP address and private REST limits on User ID; sub-account limit is 1,000 order requests per 2 seconds.",
     "source_url": "https://www.okx.com/docs-v5/en/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01",
+    "per_10s": null,
+    "other": [
+     {
+      "requests": 1000,
+      "window": "per 2 seconds (sub-account order requests)"
+     }
+    ]
    },
    "commercial_use": null,
    "latency_ms": 4299,
@@ -30016,7 +30037,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://docs.deribit.com/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 4978,
@@ -30052,7 +30073,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://docs.dydx.exchange/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 9879,
@@ -30077,8 +30098,8 @@
    "sample_request": "https://lite-api.jup.ag/price/v3?ids=So11111111111111111111111111111111111111112",
    "sample_status": 200,
    "rate_limit": {
-    "status": "not_published",
-    "per_second": null,
+    "status": "published",
+    "per_second": 0.5,
     "per_minute": null,
     "per_hour": null,
     "per_day": null,
@@ -30086,9 +30107,9 @@
     "burst": null,
     "scope": "unknown",
     "on_limit": null,
-    "note": null,
+    "note": "Keyless requests are limited to 0.5 requests per second; a free API key plan starts at 1 request per second and paid plans go higher.",
     "source_url": "https://dev.jup.ag/docs/price",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 10039,
@@ -30124,7 +30145,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://github.com/Blockstream/esplora/blob/master/API.md",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5293,
@@ -30160,7 +30181,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://github.com/pollinations/pollinations",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5277,
@@ -30196,7 +30217,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://openrouter.ai/docs",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 10476,
@@ -30232,7 +30253,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://llm7.io/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 4885,
@@ -30257,7 +30278,7 @@
    "sample_request": "https://data.sec.gov/submissions/CIK0000320193.json",
    "sample_status": 200,
    "rate_limit": {
-    "status": "published",
+    "status": "not_published",
     "per_second": null,
     "per_minute": null,
     "per_hour": null,
@@ -30266,9 +30287,9 @@
     "burst": null,
     "scope": "unknown",
     "on_limit": null,
-    "note": "Fair access: maximum 10 requests per second (SEC API documentation) https://www.sec.gov/edgar/sec-api-documentation",
+    "note": "Provider docs read in full; no numeric rate limit stated, automated access referred to SEC Privacy and Security Policy and Developer FAQs.",
     "source_url": "https://www.sec.gov/edgar/sec-api-documentation",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 10831,
@@ -30304,7 +30325,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://docs.docker.com/docker-hub/api/latest/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 10140,
@@ -30340,7 +30361,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://huggingface.co/docs/hub/api",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 4891,
@@ -30376,7 +30397,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://wiki.openstreetmap.org/wiki/Overpass_API",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 6175,
@@ -30412,7 +30433,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://brightsky.dev/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 4778,
@@ -30448,7 +30469,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://chembl.gitbook.io/chembl-interface-documentation/web-services",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5063,
@@ -30556,7 +30577,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://developers.vam.ac.uk/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5136,
@@ -30619,16 +30640,16 @@
    "rate_limit": {
     "status": "published",
     "per_second": null,
-    "per_minute": null,
+    "per_minute": 1000,
     "per_hour": null,
     "per_day": null,
     "per_month": null,
     "burst": null,
-    "scope": "unknown",
-    "on_limit": null,
-    "note": "1000 API calls per minute (Sleeper API docs) https://docs.sleeper.com/",
+    "scope": "per_ip",
+    "on_limit": "Risk of being IP-blocked",
+    "note": "Docs advise staying under 1000 API calls per minute.",
     "source_url": "https://docs.sleeper.com/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 4790,
@@ -30664,7 +30685,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://docs.deps.dev/api/v3/",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 4956,
@@ -30698,9 +30719,9 @@
     "burst": null,
     "scope": "unknown",
     "on_limit": null,
-    "note": null,
+    "note": "Docs describe polite and common rate limit pools but state no numeric limit.",
     "source_url": "https://ecosyste.ms/api",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 4923,
@@ -30772,7 +30793,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 5638,
@@ -30797,18 +30818,28 @@
    "sample_request": "https://api.certspotter.com/v1/issuances?domain=example.com&include_subdomains=true&expand=dns_names",
    "sample_status": 200,
    "rate_limit": {
-    "status": "not_published",
-    "per_second": null,
-    "per_minute": null,
+    "status": "published",
+    "per_second": 5,
+    "per_minute": 75,
     "per_hour": null,
     "per_day": null,
     "per_month": null,
     "burst": null,
     "scope": "unknown",
     "on_limit": null,
-    "note": null,
+    "note": "Free Small tier limits; docs note limits may be reduced during high load.",
     "source_url": "https://sslmate.com/certspotter/api",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01",
+    "other": [
+     {
+      "requests": 100,
+      "window": "per hour, single-hostname queries, free Small tier"
+     },
+     {
+      "requests": 10,
+      "window": "per hour, full-domain queries, free Small tier"
+     }
+    ]
    },
    "commercial_use": null,
    "latency_ms": 9719,
@@ -30844,7 +30875,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://developers.google.com/speed/public-dns/docs/doh/json",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 4840,
@@ -30869,18 +30900,24 @@
    "sample_request": "https://stat.ripe.net/data/network-info/data.json?resource=8.8.8.8",
    "sample_status": 200,
    "rate_limit": {
-    "status": "not_published",
+    "status": "published",
     "per_second": null,
     "per_minute": null,
     "per_hour": null,
     "per_day": null,
     "per_month": null,
     "burst": null,
-    "scope": "unknown",
+    "scope": "per_ip",
     "on_limit": null,
-    "note": null,
+    "note": "Docs state no limit on the amount of requests; register if regularly doing more than 1000 requests/day.",
     "source_url": "https://stat.ripe.net/docs/data_api",
-    "last_verified": "2026-12-28"
+    "last_verified": "2027-01-01",
+    "other": [
+     {
+      "requests": 8,
+      "window": "concurrent requests per IP address"
+     }
+    ]
    },
    "commercial_use": null,
    "latency_ms": 10143,
@@ -30908,17 +30945,17 @@
     "status": "published",
     "per_second": null,
     "per_10s": null,
-    "per_minute": null,
+    "per_minute": 20,
     "per_hour": null,
-    "per_day": null,
+    "per_day": 1000,
     "per_month": null,
-    "other": "20 requests per window (ratelimit-limit header, reset 3s observed)",
-    "scope": "unknown",
+    "other": null,
+    "scope": "per_ip",
     "burst": null,
     "on_limit": null,
-    "note": "Observed live on 2026-12-14: ratelimit-limit 20, ratelimit-reset 3. No key needed, an optional key raises the limit.",
+    "note": "About 20 calls a minute without a key and 1,000 a day on the REST API; a free key raises limits to 60 a minute and 5,000 data calls a day.",
     "source_url": "https://copy.top/developers",
-    "last_verified": "2026-12-14"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 4919,
@@ -30956,7 +30993,7 @@
     "on_limit": null,
     "note": null,
     "source_url": "https://tronix.rent/tron-energy-api",
-    "last_verified": "2026-12-14"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": null,
    "latency_ms": 4989,
@@ -30982,7 +31019,7 @@
    "sample_status": null,
    "rate_limit": {
     "burst": null,
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "note": "Batch docs_url notes the Text Data Server is discontinued and links to the new Data API; the limit was read from the new Data API page.",
     "on_limit": "Exceeding request limits will result in access being blocked; HTTP 429 Too Many Requests",
     "per_day": null,
@@ -30996,7 +31033,7 @@
    },
    "commercial_use": {
     "attribution_required": "not_stated",
-    "last_verified": "2026-12-07",
+    "last_verified": "2027-01-01",
     "licence_note": "US government public domain, may be used without charge for any lawful purpose",
     "source_url": "https://www.weather.gov/disclaimer",
     "status": "allowed",
@@ -31036,9 +31073,9 @@
     "scope": "per_ip",
     "burst": null,
     "on_limit": "HTTP 429 with Retry-After seconds",
-    "note": "120 requests per 60 seconds shared across REST and MCP per IPv4 address or IPv6 /64 prefix, observed live in X-RateLimit-Limit header on 2026-12-29",
+    "note": "120 requests per 60 seconds shared across REST and MCP per IPv4 address or IPv6 /64 prefix, observed live in X-RateLimit-Limit header on 2026-12-29; the docs page itself states no numeric limit (rechecked 2027-01-01)",
     "source_url": "https://www.elek.ro/dezvoltatori/",
-    "last_verified": "2026-12-29"
+    "last_verified": "2027-01-01"
    },
    "commercial_use": {
     "status": "not_stated",
@@ -31047,7 +31084,7 @@
     "upgrade_note": null,
     "licence_note": "Docs state free read access with no account or API key and ask users to credit Elek with its URL plus the original source and date. No commercial-use prohibition is stated.",
     "source_url": "https://www.elek.ro/dezvoltatori/",
-    "last_verified": "2026-12-29"
+    "last_verified": "2027-01-01"
    },
    "latency_ms": 5436,
    "last_checked": "2026-12-29T11:33:30Z"
